@@ -23,7 +23,7 @@ atualiza o bloco gerenciado do `AGENTS.md`.
 | --- | --- |
 | `brandfy install .` | Instala todas as skills e prepara o projeto consumidor. |
 | `brandfy update` | Atualiza as skills, reconcilia a estrutura e confere o setup. |
-| `brandfy doctor` | Diagnostica Node.js, as 19 skills, lock, configuração e arquivos da marca. |
+| `brandfy doctor` | Diagnostica Node.js, as 20 skills, lock, configuração e arquivos da marca. |
 
 O diretório usado por `update` e `doctor` é o projeto atual. Para instalar em
 outro local, informe esse caminho somente no comando `install`, como em

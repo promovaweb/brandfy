@@ -24,7 +24,7 @@ Depois, na raiz do projeto que receberá a marca:
 brandfy install .
 ```
 
-O `install` instala as 19 skills e prepara a estrutura do projeto:
+O `install` instala as 20 skills e prepara a estrutura do projeto:
 
 - prepara `.brandfy/` e cria ou confere `BRAND.md`;
 - deixa `brand/README.md` como índice e cria os diretórios esperados;
@@ -47,7 +47,7 @@ Para conferir a instalação e os arquivos:
 brandfy doctor
 ```
 
-O diagnóstico confere o Node.js, as 19 skills e o `skills-lock.json`. Depois
+O diagnóstico confere o Node.js, as 20 skills e o `skills-lock.json`. Depois
 verifica `.brandfy/config.yaml`, `BRAND.md`, `brand/README.md` e o bloco do
 `AGENTS.md`. Ele também informa se `MVP.md` foi encontrado na raiz, sem
 reprovar a ausência, porque essa entrada é opcional.
