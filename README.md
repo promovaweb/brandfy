@@ -62,7 +62,7 @@ npm install --global @promovaweb/brandfy
 brandfy install .
 ```
 
-O comando instala as 19 skills pelo gerenciador `skills`, cria `.brandfy/` e
+O comando instala as 20 skills pelo gerenciador `skills`, cria `.brandfy/` e
 prepara `BRAND.md` e `brand/`. Também adiciona um bloco gerenciado ao
 `AGENTS.md`. Arquivos seus fora desse bloco continuam intactos.
 

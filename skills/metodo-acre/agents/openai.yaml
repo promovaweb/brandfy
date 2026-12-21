@@ -1,0 +1,4 @@
+interface:
+  display_name: "Método A.C.R.E."
+  short_description: "Marketing orientado por evidência: A, C, R e E"
+  default_prompt: "Use $metodo-acre para planejar ou revisar esta oferta com o Método A.C.R.E."

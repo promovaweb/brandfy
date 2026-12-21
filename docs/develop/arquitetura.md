@@ -35,7 +35,7 @@ SemVer, conferida por `npm run release:check`.
 
 ## Tipos de skill
 
-As 19 skills cumprem cinco papéis:
+As 20 skills cumprem cinco papéis:
 
 | Papel | Skills |
 | --- | --- |

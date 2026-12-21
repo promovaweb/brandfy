@@ -34,6 +34,7 @@ export const REQUIRED_SKILLS = [
   "brandfy-manual",
   "brandfy-guia-pdf",
   "brandfy-auditoria",
+  "metodo-acre",
 ];
 
 export async function exists(target) {

@@ -6,7 +6,7 @@ A pessoa usuária conversa somente com `$brandfy`. Essa skill lê o estado do
 projeto, identifica a próxima etapa e chama as especialistas instaladas sem
 expor scripts, argumentos ou uma sequência manual de comandos.
 
-As 19 skills formam um sistema coordenado. Cada uma possui uma responsabilidade
+As 20 skills formam um sistema coordenado. Cada uma possui uma responsabilidade
 própria, mas a pessoa usuária não precisa escolher entre elas. O resultado de
 uma etapa alimenta a próxima em `.brandfy/`, `BRAND.md` e `brand/`.
 
@@ -141,6 +141,17 @@ Confere a estrutura e a consistência entre `BRAND.md` e `brand/`. Verifica
 também os arquivos prometidos, as dimensões, o contraste, as licenças, os links
 e as saídas compiladas. Registra
 reprovações, avisos, comprovações e próximos passos em `.brandfy/audit.md`.
+
+## Marketing e evidência
+
+### `metodo-acre`
+
+Aplica o Método A.C.R.E. (Atrair, Converter, Relacionar, Estudar) a planos,
+campanhas, peças e diagnósticos. Delimita o acre de trabalho, escolhe um
+resultado verificável, separa fato, relato, hipótese, simulação e dado ausente
+e mede a cobertura de 0/4 a 4/4 separadamente do resultado comercial. Quando a
+entrega é a própria marca, `$brandfy` coordena as especialistas; esta skill
+orienta a decisão de marketing que consome a marca.
 
 ## O que você precisa fazer
 
