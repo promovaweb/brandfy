@@ -1,15 +1,22 @@
 /**
  * Rasteriza os SVGs aprovados e cria um manifesto verificável dos ativos.
  *
- * O script usa ImageMagick porque ele preserva transparência e permite
- * inspecionar as dimensões sem adicionar dependências ao projeto consumidor.
+ * O Chrome desenha o SVG como ele aparece no navegador, e o ImageMagick recorta
+ * e reduz. Sem Chrome, o ImageMagick desenha sozinho, com um aviso: ele pode
+ * perder linhas sem preenchimento.
  */
 
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
-import { mkdir, readFile, readdir, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
+import os from "node:os";
 import path from "node:path";
+
+import { findChrome, renderSvgWithChrome } from "./chrome.mjs";
+
+/** Largura do desenho original, reduzido depois para cada tamanho. */
+const MASTER_WIDTH = 2048;
 
 function parseArguments(argv) {
   const options = {
@@ -179,12 +186,21 @@ async function main() {
     throw new Error(`Nenhum SVG encontrado em ${input}.`);
   }
 
+  const chromePath = findChrome();
+  const temporary = await mkdtemp(path.join(os.tmpdir(), "brandfy-export-"));
   const assets = [];
+  try {
   for (const fileName of svgFiles) {
     const source = path.join(input, fileName);
     const stem = path.basename(fileName, ".svg");
     const compact = /(icon|symbol|mark|favicon|compact)/i.test(stem);
     const widths = compact ? [16, 32, 48, 180, 192, 512] : [512, 1024, 2048];
+    const sourceContent = await readFile(source, "utf8");
+    if (/<text\b/i.test(sourceContent)) {
+      console.warn(
+        `Aviso: ${fileName} contém elemento <text> e depende de fonte instalada. Converta o nome em curvas com: node skills/brandfy-logo/scripts/build-wordmark.mjs --name "Marca" --family "Fonte" --weight 700 --output ${source}`,
+      );
+    }
     const sourceDimensions = await dimensions(source);
 
     assets.push({
@@ -195,14 +211,36 @@ async function main() {
       sha256: await sha256(source),
     });
 
-    for (const width of widths) {
-      const target = path.join(output, `${stem}-${width}w.png`);
-      await rasterizeSvg({
-        source,
-        target,
-        width,
+    let master = null;
+    if (chromePath) {
+      const raw = path.join(temporary, `${stem}-raw.png`);
+      const area = await renderSvgWithChrome({
+        chromePath,
+        svg: sourceContent,
+        size: sourceDimensions,
+        width: MASTER_WIDTH,
+        target: raw,
         fontPath,
       });
+      master = path.join(temporary, `${stem}.png`);
+      run("magick", [
+        raw, "-crop", `${area.width}x${area.height}+0+0`, "+repage", master,
+      ]);
+    } else if (/\bstroke=/i.test(sourceContent)) {
+      console.warn(
+        `Aviso: ${fileName} tem linhas e nenhum Chrome foi encontrado. Confira os PNGs, porque o ImageMagick pode apagar essas linhas. Instale o Chrome ou informe o caminho em BRANDFY_CHROME.`,
+      );
+    }
+
+    for (const width of widths) {
+      const target = path.join(output, `${stem}-${width}w.png`);
+      if (master) {
+        run("magick", [
+          master, "-resize", `${width}x${width}`, "-depth", "8", "-strip", target,
+        ]);
+      } else {
+        await rasterizeSvg({ source, target, width, fontPath });
+      }
 
       assets.push({
         path: path.relative(path.dirname(manifestPath), target),
@@ -214,6 +252,10 @@ async function main() {
     }
   }
 
+  } finally {
+    await rm(temporary, { recursive: true, force: true });
+  }
+
   const manifest = {
     schemaVersion: 1,
     generatedAt: new Date().toISOString(),
@@ -223,4 +265,9 @@ async function main() {
   console.log(`${assets.length} ativos registrados em ${manifestPath}.`);
 }
 
-await main();
+try {
+  await main();
+} catch (error) {
+  console.error(error instanceof Error ? error.message : String(error));
+  process.exitCode = 1;
+}

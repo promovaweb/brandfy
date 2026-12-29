@@ -28,10 +28,10 @@ description: Define o sistema visual da marca além do logo. Use para criar dire
 3. Definir a cor-base a partir de pesquisa ou preferência declarada, nunca por
    gosto do agente: usar cor de referência pesquisada na categoria, cultura ou
    concorrência, ou a cor preferida registrada em `preferences` na entrevista
-   (`.brandfy/interview.json`, ver `$brandfy-entrevista`). Quando nenhuma das
+   (`.brandfy/interview.json`, ver a skill `brandfy-entrevista`). Quando nenhuma das
    duas existir, perguntar ao responsável pela marca antes de prosseguir.
 4. Ajustar essa cor-base tecnicamente pelo círculo cromático: escolher um
-   esquema de harmonia com `$brandfy-design-tokens`
+   esquema de harmonia com a skill `brandfy-design-tokens`
    (`references/circulo-cromatico.md`) e registrar origem, esquema e escolha
    em `CHROMATIC.md`.
 5. Definir paleta funcional com combinações de fundo, texto, acento, estado e
@@ -41,8 +41,8 @@ description: Define o sistema visual da marca além do logo. Use para criar dire
 7. Prototipar as rotas em página web, avatar, peça social e documento.
 8. Selecionar uma rota e registrar os princípios em
    `.brandfy/visual-direction.md`.
-9. Encaminhar cores e tipografia para `$brandfy-design-tokens` e
-   `$brandfy-tipografia-web`.
+9. Encaminhar cores e tipografia para as skills `brandfy-design-tokens` e
+   `brandfy-tipografia-web`.
 
 O sistema visual precisa continuar reconhecível sem o logo. Não depender
 somente da cor para comunicar estado ou hierarquia.

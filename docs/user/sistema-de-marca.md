@@ -64,6 +64,15 @@ previsíveis, a partir de arquivos vetoriais e fontes licenciadas. A seleção
 testa o logo reduzido, em uma cor e impresso, como avatar e favicon e sobre
 fundos claros e escuros.
 
+Para escolher a fonte, `brandfy-tipografia-web` monta uma página com o nome da
+sua marca desenhado em cada opção do Google Fonts, em fundo claro e escuro. O
+agente recomenda uma delas e espera a sua resposta.
+
+![Página de opções de fonte com o nome Brandfy em Manrope e Archivo](imagens/opcoes-de-fonte.png)
+
+Depois da escolha, o nome do logo é convertido em desenho e aparece igual em
+qualquer computador.
+
 ## Gates de aprovação
 
 O fluxo interrompe a passagem para o visual quando nome, público, promessa ou

@@ -141,7 +141,7 @@ test("importa MVP.md, deriva a base da marca e lista lacunas", async () => {
 test("brandfy orquestra o MVP diretamente e não depende do CLI", async () => {
   const brandfy = await readFile("skills/brandfy/SKILL.md", "utf8");
   assert.match(brandfy, /Procurar `MVP\.md` somente na raiz/);
-  assert.match(brandfy, /chamar `\$brandfy-mvp`/);
+  assert.match(brandfy, /chamar a skill `brandfy-mvp`/);
   assert.match(brandfy, /única porta de entrada conversacional/);
   assert.doesNotMatch(brandfy, /brandfy mvp import/);
 });

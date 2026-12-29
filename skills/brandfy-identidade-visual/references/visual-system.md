@@ -37,7 +37,7 @@ responsável pela marca, registrada em `CHROMATIC.md`. A relação entre
 `primary` e `accent` nasce do círculo cromático (esquema monocromático,
 análogo, complementar, split-complementar, tríade ou tetrádico), não de
 tentativa isolada. Consulte `references/circulo-cromatico.md` na skill
-`$brandfy-design-tokens`.
+`brandfy-design-tokens`.
 
 A paleta precisa separar cores de origem de funções semânticas. Teste texto,
 links, foco, controles e estados segundo as

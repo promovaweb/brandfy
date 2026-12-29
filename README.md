@@ -42,6 +42,21 @@ faltam: propósito, posicionamento, voz, cores, tipografia, logo e aplicações.
 O resultado é um manual consultável por pessoas e por agentes antes de criar
 qualquer peça nova.
 
+![Guia web da marca Brandfy, gerado pelo próprio Brandfy](docs/user/imagens/guia-web.png)
+
+No fim do percurso, você recebe:
+
+- o **guia da marca** em página web e em PDF, com logo, cores, fontes, voz e
+  exemplos;
+- até **27 peças prontas** em PNG para posts, stories, vídeo, slides, email,
+  cartão e site;
+- o logo em SVG e PNG, com o nome desenhado em curvas para aparecer igual em
+  qualquer computador;
+- opções de fontes do Google Fonts para comparar com o nome da sua marca antes
+  de escolher.
+
+![Peças da marca Brandfy para posts, stories, vídeo, slides, site e cartão](docs/user/imagens/pecas.png)
+
 O projeto atende quem está criando uma marca do zero e quem precisa organizar
 uma identidade existente. A conversa acontece em linguagem natural com a skill
 `$brandfy`. Ela chama as especialistas na ordem certa, sem exigir que você

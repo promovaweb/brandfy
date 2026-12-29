@@ -8,6 +8,7 @@
 import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fetchWithRetry } from "./network.mjs";
 
 function parseArguments(argv) {
   const options = { manifest: ".brandfy/fonts.json", output: "brand/fonts" };
@@ -65,7 +66,7 @@ async function main() {
         throw new Error(`A fonte ${file.file} precisa registrar sua licença.`);
       }
 
-      const response = await fetch(file.url);
+      const response = await fetchWithRetry(file.url);
       if (!response.ok) {
         throw new Error(`Falha ao baixar ${file.url}: HTTP ${response.status}.`);
       }

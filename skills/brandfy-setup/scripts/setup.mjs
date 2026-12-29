@@ -252,9 +252,9 @@ const DEFAULT_CHROMATIC = `# CHROMATIC.md
 Este arquivo é o guia de cores da marca. Ele registra a origem da cor,
 o esquema do círculo cromático usado para relacionar as famílias e a decisão
 final, para que qualquer pessoa ou agente entenda por que a paleta é essa e
-não outra. O raciocínio técnico completo do círculo cromático está em
-\`.codex/skills\` ou na skill instalada \`$brandfy-design-tokens\`
-(\`references/circulo-cromatico.md\`); este arquivo guarda o resultado
+não outra. O raciocínio técnico completo do círculo cromático está na skill
+instalada \`brandfy-design-tokens\` (\`references/circulo-cromatico.md\`, em
+\`.agents/skills/\` ou \`.claude/skills/\`); este arquivo guarda o resultado
 aplicado a esta marca, não o método.
 
 ## Origem da cor

@@ -23,13 +23,14 @@ mas não mistura trabalho reservado com arquivos destinados a publicação.
 ## CLI e gerenciador de skills
 
 O pacote npm vive em `cli/` e expõe o comando `brandfy`. Essa camada resolve a
-versão empacotada do `skills`, executa `skills add` no projeto consumidor e
+versão empacotada do `skills`, executa `skills add` no projeto consumidor para
+`claude-code`, `codex`, `antigravity-cli` e `opencode` (`DEFAULT_AGENTS`) e
 localiza os scripts instalados em `.agents/skills/`, `.codex/skills/` ou
 `.claude/skills/`.
 
 O CLI não incorpora uma segunda cópia dos geradores. `brandfy install`,
 `brandfy update` e `brandfy doctor` cuidam somente da instalação e da saúde do
-projeto. `$brandfy` chama os arquivos das skills instaladas, mantendo uma única
+projeto. A skill `brandfy` chama os arquivos das skills instaladas, mantendo uma única
 fonte para o comportamento. O framework, o pacote npm e o ebook usam a mesma
 SemVer, conferida por `npm run release:check`.
 

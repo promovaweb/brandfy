@@ -28,7 +28,7 @@ naming, voz, visual e logo até receberem confirmação.
 
 ## Fluxo
 
-1. Quando `MVP.md` existir na raiz, `$brandfy` chama o importador interno de
+1. Quando `MVP.md` existir na raiz, a skill `brandfy` chama o importador interno de
    `brandfy-mvp` com esse arquivo como origem. O usuário não precisa executar o
    script da especialista.
 
@@ -45,5 +45,5 @@ naming, voz, visual e logo até receberem confirmação.
 ## Validação
 
 O fluxo verifica o frontmatter e os marcadores `mvpfy:section` antes de gravar.
-Quando `MVP.md` muda, `$brandfy` pode importar o arquivo novamente; a origem
+Quando `MVP.md` muda, a skill `brandfy` pode importar o arquivo novamente; a origem
 permanece preservada e os blocos gerenciados são recompilados.

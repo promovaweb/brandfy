@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "source": "Google Fonts",
+  "pairs": [
+    {
+      "id": "space-grotesk",
+      "personality": "tecnica",
+      "title": { "family": "Space Grotesk", "weight": 700 },
+      "body": { "family": "IBM Plex Sans", "weights": [400, 500, 700] },
+      "note": "Geométrica com cortes angulares que dão precisão técnica sem perder legibilidade.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "red-hat-display",
+      "personality": "tecnica",
+      "title": { "family": "Red Hat Display", "weight": 800 },
+      "body": { "family": "Red Hat Text", "weights": [400, 500, 700] },
+      "note": "Aberturas amplas e traço firme, desenhada para interfaces e documentação de produto.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "familjen-grotesk",
+      "personality": "tecnica",
+      "title": { "family": "Familjen Grotesk", "weight": 700 },
+      "body": { "family": "Source Sans 3", "weights": [400, 500, 700] },
+      "note": "Grotesca contida com curvas sutis nos terminais, boa para tecnologia discreta.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "chakra-petch",
+      "personality": "tecnica",
+      "title": { "family": "Chakra Petch", "weight": 700 },
+      "body": { "family": "Sora", "weights": [400, 500, 700] },
+      "note": "Cantos chanfrados de construção modular, com presença marcada em telas e painéis.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "gabarito",
+      "personality": "amigavel",
+      "title": { "family": "Gabarito", "weight": 800 },
+      "body": { "family": "Figtree", "weights": [400, 500, 700] },
+      "note": "Compacta, aberta e acolhedora, com peso forte que funciona bem em tamanhos reduzidos.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "nunito",
+      "personality": "amigavel",
+      "title": { "family": "Nunito", "weight": 800 },
+      "body": { "family": "Nunito Sans", "weights": [400, 500, 700] },
+      "note": "Terminais arredondados e proporções equilibradas que suavizam o tom sem infantilizar.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "baloo-2",
+      "personality": "amigavel",
+      "title": { "family": "Baloo 2", "weight": 700 },
+      "body": { "family": "Mulish", "weights": [400, 500, 700] },
+      "note": "Curvas generosas e cheias de calor, indicada para marcas próximas e expressivas.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "fredoka",
+      "personality": "amigavel",
+      "title": { "family": "Fredoka", "weight": 600 },
+      "body": { "family": "Karla", "weights": [400, 500, 700] },
+      "note": "Formas arredondadas e regulares, fáceis de reconhecer em embalagens e aplicativos.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "outfit",
+      "personality": "amigavel",
+      "title": { "family": "Outfit", "weight": 700 },
+      "body": { "family": "Figtree", "weights": [400, 500, 700] },
+      "note": "Geométrica limpa com curvas macias, moderna e direta para produtos digitais.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "bricolage-grotesque",
+      "personality": "criativa",
+      "title": { "family": "Bricolage Grotesque", "weight": 800 },
+      "body": { "family": "Instrument Sans", "weights": [400, 500, 700] },
+      "note": "Recortes visíveis e ritmo próprio, com ar de oficina tipográfica contemporânea.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "syne",
+      "personality": "criativa",
+      "title": { "family": "Syne", "weight": 800 },
+      "body": { "family": "Work Sans", "weights": [400, 500, 700] },
+      "note": "Proporção larga e contraste expressivo, pensada para identidade autoral e cultura.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "unbounded",
+      "personality": "criativa",
+      "title": { "family": "Unbounded", "weight": 700 },
+      "body": { "family": "Onest", "weights": [400, 500, 700] },
+      "note": "Letras largas de corte incisivo que criam silhueta forte em títulos e wordmarks.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "anybody",
+      "personality": "criativa",
+      "title": { "family": "Anybody", "weight": 800 },
+      "body": { "family": "Hanken Grotesk", "weights": [400, 500, 700] },
+      "note": "Desenho encorpado com curvas tensas, boa para comunicação enérgica e campanhas.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "cormorant",
+      "personality": "elegante",
+      "title": { "family": "Cormorant", "weight": 600 },
+      "body": { "family": "Jost", "weights": [400, 500, 700] },
+      "note": "Serifa clássica de alto contraste e hastes finas, ideal para marcas refinadas.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "playfair-display",
+      "personality": "elegante",
+      "title": { "family": "Playfair Display", "weight": 700 },
+      "body": { "family": "Lato", "weights": [400, 700] },
+      "note": "Serifa transicional com curvas generosas e presença clássica em títulos grandes.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "italiana",
+      "personality": "elegante",
+      "title": { "family": "Italiana", "weight": 400 },
+      "body": { "family": "Raleway", "weights": [400, 500, 700] },
+      "note": "Traço fino e delicado inspirado na caligrafia italiana de alta costura.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "marcellus",
+      "personality": "elegante",
+      "title": { "family": "Marcellus", "weight": 400 },
+      "body": { "family": "Mulish", "weights": [400, 500, 700] },
+      "note": "Serifa inscricional discreta de peso único, solene e equilibrada.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "fraunces",
+      "personality": "editorial",
+      "title": { "family": "Fraunces", "weight": 800 },
+      "body": { "family": "Commissioner", "weights": [400, 500, 700] },
+      "note": "Serifa macia com terminais orgânicos que mistura peso editorial e calor humano.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "young-serif",
+      "personality": "editorial",
+      "title": { "family": "Young Serif", "weight": 400 },
+      "body": { "family": "DM Sans", "weights": [400, 500, 700] },
+      "note": "Serifa pesada de ar literário, com curvas firmes que seguram bem nomes curtos.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "newsreader",
+      "personality": "editorial",
+      "title": { "family": "Newsreader", "weight": 700 },
+      "body": { "family": "Public Sans", "weights": [400, 500, 700] },
+      "note": "Serifa jornalística desenhada para leitura longa e manchetes de autoridade.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "dm-serif-display",
+      "personality": "editorial",
+      "title": { "family": "DM Serif Display", "weight": 400 },
+      "body": { "family": "DM Sans", "weights": [400, 500, 700] },
+      "note": "Alto contraste em corte nítido, feita para títulos de impacto em revistas e sites.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "manrope",
+      "personality": "institucional",
+      "title": { "family": "Manrope", "weight": 800 },
+      "body": { "family": "Inter", "weights": [400, 500, 700] },
+      "note": "Sem serifa geométrica e neutra, segura em sistemas digitais e comunicação corporativa.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "archivo",
+      "personality": "institucional",
+      "title": { "family": "Archivo", "weight": 800 },
+      "body": { "family": "Archivo", "weights": [400, 500, 700] },
+      "note": "Grotesca sólida de inspiração gráfica, pensada para títulos fortes e sinalização.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "libre-franklin",
+      "personality": "institucional",
+      "title": { "family": "Libre Franklin", "weight": 800 },
+      "body": { "family": "Source Serif 4", "weights": [400, 500, 700] },
+      "note": "Clássica sem serifa de peso robusto, transmite solidez e clareza institucional.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "sora",
+      "personality": "institucional",
+      "title": { "family": "Sora", "weight": 700 },
+      "body": { "family": "Inter", "weights": [400, 500, 700] },
+      "note": "Geometria limpa e baixa altura de contraste, projetada para clareza em qualquer escala.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "barlow-condensed",
+      "personality": "institucional",
+      "title": { "family": "Barlow Condensed", "weight": 700 },
+      "body": { "family": "Barlow", "weights": [400, 500, 700] },
+      "note": "Condensada de cantos levemente arredondados, economiza espaço com postura firme.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "caprasimo",
+      "personality": "artesanal",
+      "title": { "family": "Caprasimo", "weight": 400 },
+      "body": { "family": "Nunito Sans", "weights": [400, 500, 700] },
+      "note": "Serifa display robusta e curva, com presença de letreiro pintado à mão.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "yeseva-one",
+      "personality": "artesanal",
+      "title": { "family": "Yeseva One", "weight": 400 },
+      "body": { "family": "Josefin Sans", "weights": [400, 500, 700] },
+      "note": "Serifa expressiva de traço marcante, combina delicadeza manual e personalidade.",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "id": "grandstander",
+      "personality": "artesanal",
+      "title": { "family": "Grandstander", "weight": 800 },
+      "body": { "family": "Mulish", "weights": [400, 500, 700] },
+      "note": "Desenho informal de inclinação viva, remete a marcas de ofício e balcão.",
+      "license": "SIL Open Font License 1.1"
+    }
+  ]
+}

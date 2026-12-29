@@ -27,7 +27,7 @@ function parseArguments(argv) {
   const options = {
     project: ".",
     input: "BRAND.md",
-    output: "brand/brand-guide.pdf",
+    output: "brand/brand-document.pdf",
     css: "brand/pdf/pdf.css",
     template: "brand/pdf/template.html",
     brandName: "",

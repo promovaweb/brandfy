@@ -28,8 +28,8 @@ test("setup cria a estrutura e preserva instruções existentes", async () => {
 
     const first = await readFile(path.join(project, "AGENTS.md"), "utf8");
     assert.match(first, /Instrução preservada/);
-    assert.match(first, /\$brandfy/);
-    assert.match(first, /\$brandfy-mvp/);
+    assert.match(first, /skill `brandfy`/);
+    assert.match(first, /skill `brandfy-mvp`/);
     assert.equal((first.match(/brandfy:consumer:start/g) ?? []).length, 1);
 
     const config = await readFile(

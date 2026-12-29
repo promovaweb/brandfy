@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://promovaweb.com/brandfy/schemas/guide.schema.json",
+  "title": "Dados editoriais do guia da marca",
+  "description": "Guarda apenas textos e regras da marca. Cores saem de brand/colors/palette.json, fontes de .brandfy/fonts.json e logos de brand/logo/svg/.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "name"],
+  "properties": {
+    "schemaVersion": {
+      "type": "integer",
+      "const": 1,
+      "description": "Versão do formato de guide.json."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Nome oficial da marca."
+    },
+    "summary": {
+      "type": "string",
+      "description": "Frase curta exibida na capa do guia."
+    },
+    "promise": {
+      "type": "string",
+      "description": "Promessa central da marca."
+    },
+    "mission": {
+      "type": "string",
+      "description": "Missão da marca."
+    },
+    "vision": {
+      "type": "string",
+      "description": "Visão da marca."
+    },
+    "values": {
+      "type": "array",
+      "description": "Lista de valores da marca.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "text"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "logo": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Regras de espaço livre e tamanho mínimo do logo.",
+      "properties": {
+        "clearSpace": {
+          "type": "string",
+          "description": "Regra de espaço livre ao redor do logo ou ícone."
+        },
+        "minIcon": {
+          "type": "string",
+          "description": "Tamanho mínimo do ícone, por exemplo 24 px."
+        },
+        "minLogo": {
+          "type": "string",
+          "description": "Largura mínima do logo completo, por exemplo 120 px."
+        }
+      }
+    },
+    "colors": {
+      "type": "array",
+      "description": "Cores principais apresentadas no mosaico, referenciadas por token de palette.json.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "token", "use"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Nome editorial da cor."
+          },
+          "token": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]+\\.[a-zA-Z0-9_-]+$",
+            "description": "Caminho do token em palette.json, como primary.950 ou accent.500."
+          },
+          "use": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Função prática da cor."
+          }
+        }
+      }
+    },
+    "scaleNames": {
+      "type": "object",
+      "description": "Nomes opcionais das escalas cromáticas exibidas na página de tons.",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "voice": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Exemplos do que evitar e do que preferir na escrita.",
+      "properties": {
+        "avoid": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "prefer": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "tones": {
+      "type": "array",
+      "description": "Variação do tom de voz por situação.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["situation", "tone"],
+        "properties": {
+          "situation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "tone": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Uso editorial de cada papel tipográfico e textos da hierarquia.",
+      "properties": {
+        "headingUse": {
+          "type": "string",
+          "description": "Onde usar a fonte de títulos."
+        },
+        "bodyUse": {
+          "type": "string",
+          "description": "Onde usar a fonte de texto."
+        },
+        "hierarchy": {
+          "type": "array",
+          "description": "Níveis de hierarquia tipográfica com textos de exemplo.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "size", "role", "text"],
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "size": {
+                "type": "integer",
+                "minimum": 12,
+                "maximum": 120
+              },
+              "role": {
+                "type": "string",
+                "enum": ["heading", "body"]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "pieces": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Textos opcionais para preencher as peças de exemplo por canal. Sem este campo, o guia deriva os textos da própria marca.",
+      "properties": {
+        "headline": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Chamada curta usada em capas, posts e abertura."
+        },
+        "message": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Frase curta de apoio usada em posts, site e apresentações."
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Pergunta curta usada no story interativo."
+        },
+        "options": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "description": "Duas opções curtas de resposta para o story de pergunta.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "description": "Passos curtos usados no story em lista.",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "listTitle": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Título opcional do story em lista."
+        },
+        "carousel": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Textos opcionais do carrossel (capa, páginas internas e fechamento).",
+          "properties": {
+            "cover": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Título da capa do carrossel."
+            },
+            "pages": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 3,
+              "description": "Textos das páginas internas do carrossel.",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "closing": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Chamada de fechamento do carrossel."
+            }
+          }
+        },
+        "cta": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Chamada de ação curta para botões e fechamento."
+        },
+        "site": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Endereço do site exibido em papelaria e cartão."
+        }
+      }
+    }
+  }
+}

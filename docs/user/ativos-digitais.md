@@ -41,12 +41,35 @@ arbitrária. Os esquemas possíveis são:
 `CHROMATIC.md`, na raiz do projeto, registra essa
 origem, o esquema escolhido e a escolha final.
 
-## Templates e aplicações
+## Peças prontas por canal
+
+Com o guia da marca pronto, o Brandfy gera as peças de cada canal com o seu
+logo, as suas cores e as suas fontes. Elas aparecem no guia e saem em PNG, no
+tamanho certo para publicar.
+
+![Peças da marca Brandfy para posts, stories, vídeo, slides, site e cartão](imagens/pecas.png)
+
+São até 27 peças:
+
+- posts, carrossel e stories;
+- capas de vídeo e slides de apresentação;
+- topo e assinatura de email;
+- cartão, papel timbrado e envelope;
+- página inicial, aplicativo e avatar.
+
+Os arquivos ficam em `brand/templates/pecas/`. Abra o `index.html` dessa pasta
+para ver todas as peças e baixar as que quiser.
+
+Os textos vêm da promessa, dos valores e das frases da sua marca. Para usar
+outros, diga ao agente o que cada peça deve dizer e peça para gerar de novo.
+
+## Modelos editáveis
 
 `brandfy-aplicacoes` define quais peças precisam existir e indica o canal, o
-formato e a situação de cada uma. `brandfy-templates-canais` instala modelos
-editáveis para Instagram, LinkedIn, email e YouTube. Cada modelo traz zona
-segura e campos variáveis, com as dimensões e um exemplo.
+formato e a situação de cada uma. `brandfy-templates-canais` instala modelos em
+SVG para Instagram, LinkedIn, email e YouTube, já com as cores, as fontes e o
+nome da marca. Use esses modelos quando quiser editar a peça em um programa de
+desenho.
 
 Para cada aplicação, o manual registra o template, a variante do logo e os
 tokens usados, junto com a saída exportada. Com esse registro, outro agente

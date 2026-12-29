@@ -8,14 +8,14 @@ somente a síntese confirmada.
 
 | Grupo do JSON | Destino principal | Validação posterior |
 | --- | --- | --- |
-| `brand`, `business` | `.brandfy/brief.md` | `$brandfy-diagnostico` |
-| `audiences`, `positioning` | `brand/strategy.md` | `$brandfy-estrategia` |
-| `personality`, `voice` | `brand/voice.md` | `$brandfy-voz` |
-| `visual`, `identity` | `.brandfy/interview-summary.md` | `$brandfy-identidade-visual` e `$brandfy-logo` |
-| `legal`, `evidence` | `brand/legal.md` | `$brandfy-naming` e revisão profissional |
-| `progress`, `facts`, `interpretations` | `.brandfy/interview-summary.md` | `$brandfy-diagnostico` |
+| `brand`, `business` | `.brandfy/brief.md` | a skill `brandfy-diagnostico` |
+| `audiences`, `positioning` | `brand/strategy.md` | a skill `brandfy-estrategia` |
+| `personality`, `voice` | `brand/voice.md` | a skill `brandfy-voz` |
+| `visual`, `identity` | `.brandfy/interview-summary.md` | as skills `brandfy-identidade-visual` e `brandfy-logo` |
+| `legal`, `evidence` | `brand/legal.md` | a skill `brandfy-naming` e revisão profissional |
+| `progress`, `facts`, `interpretations` | `.brandfy/interview-summary.md` | a skill `brandfy-diagnostico` |
 | `hypotheses`, `preferences` | `.brandfy/interview-summary.md` | Especialista do tema |
-| `operations`, `unknowns`, `decisions` | `.brandfy/interview-summary.md` | `$brandfy` |
+| `operations`, `unknowns`, `decisions` | `.brandfy/interview-summary.md` | a skill `brandfy` |
 
 ## Regras de compilação
 

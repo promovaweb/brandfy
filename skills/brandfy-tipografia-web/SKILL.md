@@ -7,25 +7,51 @@ description: Seleciona webfonts, baixa arquivos licenciados e gera CSS tipográf
 
 ## Protocolo operacional
 
-- **Plano e progresso:** planejar seleção, licença, arquivos, CSS e testes.
-- **Fontes de verdade:** ler a direção visual, as licenças e
+- **Plano e progresso:** planejar apresentação de opções, escolha da pessoa,
+  licenças, download, CSS e testes.
+- **Fontes de verdade:** ler a direção visual, o catálogo
+  [google-fonts.json](assets/google-fonts.json), as licenças e
   [webfonts.md](references/webfonts.md).
 - **Escopo e idempotência:** não baixar ou redistribuir fonte sem licença
-  compatível. Preservar arquivos existentes com hash igual.
+  compatível. Preservar escolhas existentes em `.brandfy/fonts.json` e arquivos
+  com hash igual.
 - **Validação:** conferir licença, MIME, peso, estilo, carregamento, fallback e
-  legibilidade.
-- **Resumo final:** registrar famílias, origem, licença, arquivos, CSS e
-  pendências.
+  legibilidade em Português do Brasil.
+- **Resumo final:** registrar famílias aprovadas, origem, licença, arquivos,
+  CSS e pendências.
 
 ## Fluxo
 
-1. Escolher famílias para títulos, corpo, interface e código com base no idioma,
-   no repertório necessário e nas aplicações.
-2. Preferir WOFF2 variável quando o suporte e a licença permitirem. Manter
-   arquivos estáticos apenas para pesos realmente usados.
-3. Registrar cada arquivo em `.brandfy/fonts.json`, incluindo URL direta,
-   licença, autoria, peso, estilo e hash opcional.
-4. Executar:
+1. Ler a personalidade da marca na estratégia ou na direção visual e filtrar as
+   opções do catálogo (`tecnica`, `amigavel`, `criativa`, `elegante`,
+   `editorial`, `institucional`, `artesanal`).
+2. Gerar a página autônoma de visualização com o nome da marca já convertido em
+   curvas:
+
+   ```bash
+   node <caminho-da-skill>/scripts/propose-fonts.mjs \
+     --name "Nome da Marca" \
+     --personality tecnica,institucional \
+     --output .brandfy/font-options
+   ```
+
+3. Mostrar `.brandfy/font-options/index.html` à pessoa, apresentar sua
+   recomendação com justificativa técnica e aguardar a escolha dela. O agente
+   recomenda, nunca escolhe sozinho.
+4. Após a confirmação da pessoa, gravar `.brandfy/fonts.json` e baixar os
+   textos oficiais de licença em `brand/fonts/`:
+
+   ```bash
+   node <caminho-da-skill>/scripts/choose-fonts.mjs \
+     --pair <id-escolhido> \
+     --project .
+   ```
+
+   Quando a pessoa pedir uma família do Google Fonts fora do catálogo, usar
+   `--family "Nome" --weight N --body "Nome"` com conferência automática da
+   licença. Para substituir uma escolha já registrada, confirmar com a pessoa e
+   passar `--force`.
+5. Baixar os arquivos WOFF2 e gerar `brand/fonts/fonts.css`:
 
    ```bash
    node <caminho-da-skill>/scripts/download-fonts.mjs \
@@ -33,8 +59,6 @@ description: Seleciona webfonts, baixa arquivos licenciados e gera CSS tipográf
      --output brand/fonts
    ```
 
-5. Gerar `brand/fonts/fonts.css` com `@font-face`, `font-display: swap`,
-   fallbacks e tokens de família.
 6. Definir escala, line-height, tracking, comprimentos de linha e usos por
    função no manual.
 7. Testar acentos, números, símbolos, negrito, itálico e carregamento offline.

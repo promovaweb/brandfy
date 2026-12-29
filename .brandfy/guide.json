@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "name": "Brandfy",
+  "summary": "Logo, cores, letras e jeito de falar, prontos para usar.",
+  "promise": "Da estratégia de marca ao ativo utilizável, com uma fonte que pessoas e agentes conseguem seguir.",
+  "mission": "Transformar definições de marca em sistemas claros, editáveis e reproduzíveis por pessoas e agentes.",
+  "vision": "Ser a camada de branding operacional usada para criar e manter identidades consistentes em produtos digitais e canais de comunicação.",
+  "values": [
+    {
+      "name": "Clareza",
+      "text": "Uma regra deve orientar uma escolha concreta."
+    },
+    {
+      "name": "Consistência",
+      "text": "Artefatos distintos compartilham a mesma fonte."
+    },
+    {
+      "name": "Autonomia",
+      "text": "O sistema permite execução segura sem supervisão contínua."
+    },
+    {
+      "name": "Rastreabilidade",
+      "text": "Ativos, tokens e guias informam sua origem."
+    },
+    {
+      "name": "Acessibilidade",
+      "text": "Contraste e legibilidade fazem parte da identidade."
+    }
+  ],
+  "logo": {
+    "clearSpace": "Mantenha uma margem livre de 12,5% da largura do ícone, em todos os lados.",
+    "minIcon": "24 px",
+    "minLogo": "120 px"
+  },
+  "colors": [
+    {
+      "name": "Petróleo",
+      "token": "primary.950",
+      "use": "Fundo institucional e texto"
+    },
+    {
+      "name": "Coral goiaba",
+      "token": "accent.500",
+      "use": "Criação e destaque"
+    },
+    {
+      "name": "Turquesa",
+      "token": "primary.500",
+      "use": "Parentesco com a Promovaweb"
+    },
+    {
+      "name": "Névoa",
+      "token": "neutral.50",
+      "use": "Superfície clara"
+    },
+    {
+      "name": "Coral profundo",
+      "token": "accent.800",
+      "use": "Texto de destaque em fundo claro"
+    }
+  ],
+  "scaleNames": {
+    "primary": "Turquesa e petróleo",
+    "accent": "Coral",
+    "neutral": "Neutros"
+  },
+  "voice": {
+    "avoid": [
+      "Deixe tudo incrível.",
+      "Use essa cor porque fica bonita."
+    ],
+    "prefer": [
+      "Aplique a variante escura e confira o contraste.",
+      "Use coral para criação e destaque."
+    ]
+  },
+  "tones": [
+    {
+      "situation": "Manual",
+      "tone": "Preciso, didático e normativo"
+    },
+    {
+      "situation": "Interface",
+      "tone": "Curto, direto e acionável"
+    },
+    {
+      "situation": "Conteúdo",
+      "tone": "Seguro, curioso e visual"
+    },
+    {
+      "situation": "Erro",
+      "tone": "Específico sobre causa, impacto e correção"
+    }
+  ],
+  "typography": {
+    "headingUse": "Títulos, chamadas e nome do logo.",
+    "bodyUse": "Texto corrido, interface e dados.",
+    "hierarchy": [
+      {
+        "label": "Abertura",
+        "size": 56,
+        "role": "heading",
+        "text": "Marca pronta para agentes"
+      },
+      {
+        "label": "Título",
+        "size": 40,
+        "role": "heading",
+        "text": "Escolha a versão pelo fundo"
+      },
+      {
+        "label": "Subtítulo",
+        "size": 24,
+        "role": "heading",
+        "text": "Cores para telas e documentos"
+      },
+      {
+        "label": "Texto",
+        "size": 16,
+        "role": "body",
+        "text": "Aplique a variante escura e confira o contraste antes de publicar."
+      }
+    ]
+  },
+  "pieces": {
+    "headline": "Marca consistente, com agentes",
+    "message": "Sua marca também precisa de sistema.",
+    "question": "Qual logo vai aqui?",
+    "options": [
+      "O claro",
+      "O escuro"
+    ],
+    "listTitle": "Antes de publicar",
+    "steps": [
+      "Confira o contraste",
+      "Confira a versão do logo",
+      "Confira a margem livre"
+    ],
+    "carousel": {
+      "cover": "Como usar o logo sem errar",
+      "pages": [
+        "Fundo claro, logo escuro",
+        "Fundo escuro, logo claro",
+        "Fundo colorido, logo com placa"
+      ],
+      "closing": "Salve para o próximo post"
+    },
+    "cta": "Criar marca",
+    "site": "suaempresa.com"
+  }
+}

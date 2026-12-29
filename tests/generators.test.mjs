@@ -230,3 +230,18 @@ test("guia instala o design system de PDF sem substituir alterações", async ()
     await rm(project, { recursive: true, force: true });
   }
 });
+
+test("exportação avisa sobre linhas do logo quando não há Chrome", async () => {
+  const { findChrome } = await import(
+    "../skills/brandfy-ativos-logo/scripts/chrome.mjs"
+  );
+  assert.equal(
+    findChrome({ env: { PATH: "", BRANDFY_CHROME: process.execPath }, homeDir: "/nao-existe" }),
+    process.execPath,
+  );
+  const source = await readFile(
+    "skills/brandfy-ativos-logo/scripts/export-logo.mjs",
+    "utf8",
+  );
+  assert.match(source, /nenhum Chrome foi encontrado/);
+});

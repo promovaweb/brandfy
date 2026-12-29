@@ -1,0 +1,275 @@
+{
+  "brand": "Brandfy",
+  "pieces": [
+    {
+      "id": "post-simbolo-destaque",
+      "channel": "posts",
+      "channelLabel": "Posts",
+      "title": "Símbolo em destaque",
+      "file": "post-simbolo-destaque.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Para destacar o símbolo no feed"
+    },
+    {
+      "id": "post-frase-grande",
+      "channel": "posts",
+      "channelLabel": "Posts",
+      "title": "Frase grande",
+      "file": "post-frase-grande.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Para uma frase forte no feed"
+    },
+    {
+      "id": "post-faixas-de-cor",
+      "channel": "posts",
+      "channelLabel": "Posts",
+      "title": "Faixas de cor",
+      "file": "post-faixas-de-cor.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Para mostrar as faixas com as cores da marca"
+    },
+    {
+      "id": "post-letra-como-imagem",
+      "channel": "posts",
+      "channelLabel": "Posts",
+      "title": "Letra como imagem",
+      "file": "post-letra-como-imagem.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Para destacar a letra da marca no feed"
+    },
+    {
+      "id": "carrossel-01-capa",
+      "channel": "carrossel",
+      "channelLabel": "Carrossel",
+      "title": "Capa",
+      "file": "carrossel-01-capa.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Capa para abrir um carrossel no feed"
+    },
+    {
+      "id": "carrossel-02-fundo-claro",
+      "channel": "carrossel",
+      "channelLabel": "Carrossel",
+      "title": "Página 2",
+      "file": "carrossel-02-fundo-claro.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Página interna de carrossel em fundo claro"
+    },
+    {
+      "id": "carrossel-03-fundo-escuro",
+      "channel": "carrossel",
+      "channelLabel": "Carrossel",
+      "title": "Página 3",
+      "file": "carrossel-03-fundo-escuro.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Página interna de carrossel em fundo escuro"
+    },
+    {
+      "id": "carrossel-04-fundo-colorido",
+      "channel": "carrossel",
+      "channelLabel": "Carrossel",
+      "title": "Página 4",
+      "file": "carrossel-04-fundo-colorido.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Página interna de carrossel em fundo colorido"
+    },
+    {
+      "id": "carrossel-05-fechamento",
+      "channel": "carrossel",
+      "channelLabel": "Carrossel",
+      "title": "Fechamento",
+      "file": "carrossel-05-fechamento.png",
+      "width": 1080,
+      "height": 1350,
+      "usage": "Última página para fechar o carrossel"
+    },
+    {
+      "id": "story-anuncio",
+      "channel": "stories",
+      "channelLabel": "Stories",
+      "title": "Anúncio",
+      "file": "story-anuncio.png",
+      "width": 1080,
+      "height": 1920,
+      "usage": "Story para anúncio rápido"
+    },
+    {
+      "id": "story-lista",
+      "channel": "stories",
+      "channelLabel": "Stories",
+      "title": "Lista",
+      "file": "story-lista.png",
+      "width": 1080,
+      "height": 1920,
+      "usage": "Story em lista curta"
+    },
+    {
+      "id": "story-pergunta",
+      "channel": "stories",
+      "channelLabel": "Stories",
+      "title": "Pergunta",
+      "file": "story-pergunta.png",
+      "width": 1080,
+      "height": 1920,
+      "usage": "Story para abrir conversa com duas opções"
+    },
+    {
+      "id": "story-aviso",
+      "channel": "stories",
+      "channelLabel": "Stories",
+      "title": "Aviso",
+      "file": "story-aviso.png",
+      "width": 1080,
+      "height": 1920,
+      "usage": "Story de aviso com o símbolo em destaque"
+    },
+    {
+      "id": "capa-video-simbolo",
+      "channel": "videos",
+      "channelLabel": "Capas de vídeo",
+      "title": "Tema com símbolo",
+      "file": "capa-video-simbolo.png",
+      "width": 1280,
+      "height": 720,
+      "usage": "Capa de vídeo com título e símbolo"
+    },
+    {
+      "id": "capa-video-titulo",
+      "channel": "videos",
+      "channelLabel": "Capas de vídeo",
+      "title": "Título curto e grande",
+      "file": "capa-video-titulo.png",
+      "width": 1280,
+      "height": 720,
+      "usage": "Capa de vídeo com título curto e grande"
+    },
+    {
+      "id": "slide-abertura",
+      "channel": "apresentacao",
+      "channelLabel": "Apresentação",
+      "title": "Abertura",
+      "file": "slide-abertura.png",
+      "width": 1600,
+      "height": 900,
+      "usage": "Slide para abrir uma apresentação"
+    },
+    {
+      "id": "slide-conteudo",
+      "channel": "apresentacao",
+      "channelLabel": "Apresentação",
+      "title": "Conteúdo",
+      "file": "slide-conteudo.png",
+      "width": 1600,
+      "height": 900,
+      "usage": "Slide para apresentar três blocos de conteúdo"
+    },
+    {
+      "id": "slide-virada",
+      "channel": "apresentacao",
+      "channelLabel": "Apresentação",
+      "title": "Virada de tema",
+      "file": "slide-virada.png",
+      "width": 1600,
+      "height": 900,
+      "usage": "Slide para mudar de assunto na apresentação"
+    },
+    {
+      "id": "email-topo",
+      "channel": "email",
+      "channelLabel": "Email",
+      "title": "Topo da mensagem",
+      "file": "email-topo.png",
+      "width": 1200,
+      "height": 520,
+      "usage": "Topo para newsletters e comunicados por email"
+    },
+    {
+      "id": "email-assinatura",
+      "channel": "email",
+      "channelLabel": "Email",
+      "title": "Assinatura",
+      "file": "email-assinatura.png",
+      "width": 1200,
+      "height": 520,
+      "usage": "Assinatura para fechar emails da equipe"
+    },
+    {
+      "id": "cartao-frente",
+      "channel": "cartao",
+      "channelLabel": "Cartão de visita",
+      "title": "Frente",
+      "file": "cartao-frente.png",
+      "width": 1050,
+      "height": 600,
+      "usage": "Frente do cartão de visita com o logo"
+    },
+    {
+      "id": "cartao-verso",
+      "channel": "cartao",
+      "channelLabel": "Cartão de visita",
+      "title": "Verso",
+      "file": "cartao-verso.png",
+      "width": 1050,
+      "height": 600,
+      "usage": "Verso do cartão de visita com dados de contato"
+    },
+    {
+      "id": "papel-timbrado",
+      "channel": "papelaria",
+      "channelLabel": "Papelaria",
+      "title": "Papel timbrado",
+      "file": "papel-timbrado.png",
+      "width": 1240,
+      "height": 1754,
+      "usage": "Folha A4 para cartas, propostas e documentos"
+    },
+    {
+      "id": "envelope",
+      "channel": "papelaria",
+      "channelLabel": "Papelaria",
+      "title": "Envelope",
+      "file": "envelope.png",
+      "width": 1100,
+      "height": 550,
+      "usage": "Envelope para envios e documentos impressos"
+    },
+    {
+      "id": "site-pagina-inicial",
+      "channel": "site",
+      "channelLabel": "Site e aplicativo",
+      "title": "Site",
+      "file": "site-pagina-inicial.png",
+      "width": 1440,
+      "height": 900,
+      "usage": "Referência de abertura para a página inicial do site"
+    },
+    {
+      "id": "aplicativo-entrada",
+      "channel": "site",
+      "channelLabel": "Site e aplicativo",
+      "title": "Aplicativo",
+      "file": "aplicativo-entrada.png",
+      "width": 720,
+      "height": 900,
+      "usage": "Referência de tela inicial para aplicativo"
+    },
+    {
+      "id": "avatar-perfil",
+      "channel": "avatar",
+      "channelLabel": "Avatar e ícones",
+      "title": "Avatar de perfil",
+      "file": "avatar-perfil.png",
+      "width": 1080,
+      "height": 1080,
+      "usage": "Foto de perfil quadrada para redes e aplicativos"
+    }
+  ]
+}

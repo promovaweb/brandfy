@@ -37,41 +37,41 @@ interno e explique o que mudou no projeto.
 
 ## Percurso coordenado
 
-1. Chamar `$brandfy-setup` para validar a raiz do projeto, preparar `.brandfy/`,
+1. Chamar a skill `brandfy-setup` para validar a raiz do projeto, preparar `.brandfy/`,
    criar ou conferir `BRAND.md`, manter `brand/README.md` como índice e
    atualizar o bloco gerenciado do `AGENTS.md`.
-2. Procurar `MVP.md` somente na raiz. Se existir, chamar `$brandfy-mvp` para
+2. Procurar `MVP.md` somente na raiz. Se existir, chamar a skill `brandfy-mvp` para
    importar o documento sem alterá-lo, preencher o contexto e transformar os
    fatos em base de marca e briefs de assets.
-3. Ler as lacunas registradas. Chamar `$brandfy-entrevista` somente para
+3. Ler as lacunas registradas. Chamar a skill `brandfy-entrevista` somente para
    perguntas que o MVP e os arquivos existentes não respondem. Confirmar as
    respostas antes de usá-las em estratégia ou identidade.
-4. Chamar `$brandfy-diagnostico` para confrontar o contexto com o manual, os
+4. Chamar a skill `brandfy-diagnostico` para confrontar o contexto com o manual, os
    assets, os usos existentes e os arquivos do projeto.
-5. Chamar `$brandfy-estrategia` para definir propósito, posicionamento,
+5. Chamar a skill `brandfy-estrategia` para definir propósito, posicionamento,
    promessa, diferenciais, princípios, personalidade e parâmetros de escolha.
-6. Chamar `$brandfy-naming` quando o nome ainda estiver aberto e
-   `$brandfy-slogan` quando a marca precisar de uma assinatura verbal.
-7. Chamar `$brandfy-voz` para documentar voz, tons, vocabulário, mensagens e
+6. Chamar a skill `brandfy-naming` quando o nome ainda estiver aberto e
+   a skill `brandfy-slogan` quando a marca precisar de uma assinatura verbal.
+7. Chamar a skill `brandfy-voz` para documentar voz, tons, vocabulário, mensagens e
    exemplos de aplicação.
-8. Chamar `$brandfy-identidade-visual` para definir direção visual, cores,
+8. Chamar a skill `brandfy-identidade-visual` para definir direção visual, cores,
    tipografia, imagem, ilustração, iconografia e motion. A cor-base vem de
    pesquisa ou de preferência declarada na entrevista, nunca de escolha livre
    do agente, e é ajustada pelo círculo cromático. Registrar origem, esquema
    e escolha em `CHROMATIC.md`.
-9. Chamar `$brandfy-tipografia-web` para selecionar webfontes licenciadas,
+9. Chamar a skill `brandfy-tipografia-web` para selecionar webfontes licenciadas,
    hierarquia e CSS tipográfico.
-10. Chamar `$brandfy-logo` para criar ou revisar o conceito e o sistema de
-    logo. Depois chamar `$brandfy-ativos-logo` para exportar SVG, PNG,
+10. Chamar a skill `brandfy-logo` para criar ou revisar o conceito e o sistema de
+    logo. Depois chamar a skill `brandfy-ativos-logo` para exportar SVG, PNG,
     favicons, avatares e manifestos.
-11. Chamar `$brandfy-design-tokens` para gerar CSS, JSON e tema Tailwind.
-12. Chamar `$brandfy-aplicacoes` e `$brandfy-templates-canais` para produzir
+11. Chamar a skill `brandfy-design-tokens` para gerar CSS, JSON e tema Tailwind.
+12. Chamar as skills `brandfy-aplicacoes` e `brandfy-templates-canais` para produzir
     as aplicações prioritárias e os modelos editáveis de cada canal.
-13. Chamar `$brandfy-manual` para consolidar o conteúdo completo de `BRAND.md`
+13. Chamar a skill `brandfy-manual` para consolidar o conteúdo completo de `BRAND.md`
     e atualizar `brand/README.md` como índice dos arquivos.
-14. Chamar `$brandfy-guia-pdf` para compilar o manual da marca em
+14. Chamar a skill `brandfy-guia-pdf` para compilar o manual da marca em
     `brand/brand-guide.pdf`.
-15. Chamar `$brandfy-auditoria` para testar a estrutura, os links, os assets,
+15. Chamar a skill `brandfy-auditoria` para testar a estrutura, os links, os assets,
     acessibilidade, licenças, consistência e saídas finais.
 
 Uma marca existente pode pular uma etapa já aprovada quando o diagnóstico

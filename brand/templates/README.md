@@ -1,7 +1,8 @@
 # Templates de canais da Brandfy
 
-Os SVGs são fontes editáveis para agentes. Substitua apenas textos entre
-chaves e áreas indicadas para imagem; não altere logo, margens, tipografia ou
+As peças prontas em PNG ficam em `pecas/`, com uma página para ver e baixar.
+
+Os SVGs são modelos editáveis. Troque os textos de exemplo e as áreas de imagem; não altere logo, margens, tipografia ou
 cores sem revisar o manual.
 
 | Template | Dimensão | Zona segura | Limite recomendado |

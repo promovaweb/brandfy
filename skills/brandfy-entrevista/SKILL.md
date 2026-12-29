@@ -81,8 +81,8 @@ recebe responsável, pergunta e próximo passo.
    ```
 
 1. Abrir os arquivos gerados, reler com o usuário e encaminhar os próximos
-    passos para `$brandfy-diagnostico`, `$brandfy-estrategia`,
-    `$brandfy-voz` ou `$brandfy`.
+    passos para as skills `brandfy-diagnostico`, `brandfy-estrategia`,
+    `brandfy-voz` ou `brandfy`.
 
 ## Gate de saída
 

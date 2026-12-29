@@ -10,28 +10,48 @@ relação dos arquivos.
 `BRAND.md` é a fonte editorial: corrija o texto nele, não no PDF. O índice
 também não deve repetir o manual inteiro.
 
-## O PDF do projeto consumidor
+## O guia da marca
 
-Quando o manual e os assets estiverem prontos, `$brandfy` chama
-`brandfy-guia-pdf`. A especialista instala ou confere o kit de PDF em
-`brand/pdf/`, sem substituir personalizações existentes. Depois compila
-`brand/brand-guide.pdf` a partir de `BRAND.md`.
+Quando o logo, as cores, as fontes e os textos estiverem prontos, `$brandfy`
+chama `brandfy-guia-pdf`, que gera o guia com as cores e as fontes da sua
+marca. Ele sai em dois formatos, a partir dos mesmos dados:
 
-O PDF usa A4 com capa clara, Manrope nos títulos e Inter no corpo. Ele traz
-sumário, tabelas e blocos de código, com paginação e links internos. O design
-system global fica em `brand/pdf/` e inclui as licenças das fontes.
+- **Página web**, em `brand/guide/index.html`: abre no navegador, copia o
+  código da cor com um clique e baixa os arquivos do logo.
+- **PDF**, em `brand/brand-guide.pdf`: páginas horizontais para apresentar,
+  imprimir ou enviar por email.
+
+![Guia web da marca Brandfy aberto no computador](imagens/guia-web.png)
+
+O PDF mostra uma ideia por página, com logo, cores, tipografia, voz e exemplos
+de uso.
+
+![Nove páginas do guia em PDF da marca Brandfy](imagens/guia-pdf.png)
+
+A página web também funciona no celular.
+
+![Três telas do guia web da marca Brandfy no celular](imagens/guia-celular.png)
+
+As cores, as fontes e os logos listados em `BRAND.md` são atualizados junto,
+sem apagar o texto que você escreveu. Para gerar o PDF, o computador precisa ter
+o Chrome ou o Chromium instalado.
+
+Se faltar alguma informação, o Brandfy lista os campos pendentes e não gera o
+guia. Você pode pedir um rascunho, que sai identificado em todas as páginas.
 
 ## O que conferir na leitura
 
-Abra o PDF depois da compilação e confira:
+Abra a página e o PDF e confira:
 
-- capa, nome, descrição, logo e edição;
-- sumário e hierarquia dos capítulos;
-- quebras de página, tabelas, imagens e blocos de código;
-- variantes do logo, contraste, fontes e licenças;
-- URLs, rodapé, cabeçalho e propriedades do documento;
-- correspondência entre o texto do PDF e `BRAND.md`.
+- nome, promessa, missão, visão e valores;
+- logo em fundo claro, em fundo escuro e no tamanho mínimo;
+- nome e uso de cada cor;
+- fontes, com acentos e números;
+- exemplos de voz;
+- arquivos para baixar.
+
+Para corrigir, peça a mudança ao agente e gere o guia de novo. Não edite o PDF.
 
 O PDF do Brandfy em `ebooks/` é outro produto: ele contém somente o guia do
-usuário do framework. `brand/brand-guide.pdf` é o manual da marca do projeto
-consumidor.
+usuário do framework. `brand/brand-guide.pdf` é o guia da sua
+marca.

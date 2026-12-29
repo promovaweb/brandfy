@@ -8,8 +8,8 @@ description: Levanta materiais, procedência e lacunas de uma marca. Use antes d
 ## Protocolo operacional
 
 - **Plano e progresso:** planejar o levantamento de materiais, entrevistas, pesquisa e relatório.
-- **Fontes de verdade:** ler `.brandfy/`, `brand/`, a síntese de
-  `$brandfy-entrevista` quando existir, os arquivos citados pelo usuário e
+- **Fontes de verdade:** ler `.brandfy/`, `brand/`, a síntese da
+  skill `brandfy-entrevista` quando existir, os arquivos citados pelo usuário e
   [levantamento.md](references/levantamento.md).
 - **Escopo e idempotência:** não mover, renomear ou converter ativos durante o
   diagnóstico.

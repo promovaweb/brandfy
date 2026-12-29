@@ -30,10 +30,21 @@ Selecionar aplicações a partir do uso da marca. O catálogo pode incluir:
 - co-branding, patrocínio, submarcas, selo e parceria;
 - regras de motion para entrada, saída e redução do logo.
 
+## Caminho padrão
+
+1. Gerar as peças de exemplo preenchidas com a marca pelo guia (`brandfy-guia-pdf`),
+   exportar os PNGs no tamanho real em `brand/templates/pecas/` com
+   `export-pieces.mjs` e abrir a galeria local para conferir cada canal.
+2. Mostrar as peças à pessoa para validar textos, contraste, versão do logo e
+   leitura antes de criar variações novas.
+3. Quando a equipe precisar de arquivos vetoriais para edição manual, usar a
+   skill `brandfy-templates-canais` para copiar os modelos SVG já preenchidos
+   com a marca para `brand/templates/`, preservando arquivos já alterados.
+
 Salve a fonte editável em `brand/templates/` e a exportação no diretório do
 canal. Abra a peça no tamanho final para conferir texto, zona segura e logo,
 porque uma composição legível no editor pode falhar no feed móvel ou na
-impressão. Use `$brandfy-templates-canais` para os modelos de Instagram,
+impressão. Use a skill `brandfy-templates-canais` para os modelos de Instagram,
 LinkedIn, email e YouTube.
 
 ## Raciocínio do especialista

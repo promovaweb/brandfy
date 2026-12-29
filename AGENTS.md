@@ -51,16 +51,16 @@ marca em construção. `BRAND.md` é o guia completo da marca na raiz do projeto
 Ao criar ou alterar a marca:
 
 1. Leia `.brandfy/config.yaml`, `.brandfy/brief.md` e os artefatos existentes.
-2. Use `$brandfy` quando as respostas necessárias ainda não estiverem
+2. Use a skill `brandfy` quando as respostas necessárias ainda não estiverem
    confirmadas; a orquestradora chama a especialista de entrevista.
-3. Se existir `MVP.md` na raiz, `$brandfy` chama internamente `$brandfy-mvp` antes da entrevista.
+3. Se existir `MVP.md` na raiz, a skill `brandfy` chama internamente a skill `brandfy-mvp` antes da entrevista.
    O importador deve preencher tudo que o MVPFy já respondeu e listar somente
    as lacunas restantes.
 4. Preserve arquivos aprovados e registre a origem dos novos elementos.
 5. Diferencie fato, comprovação, hipótese, preferência, escolha e pendência.
 6. Atue como especialista da etapa, explique parâmetros e apresente tensões
    antes de recomendar uma direção.
-7. A pessoa usuária chama somente `$brandfy`; ela coordena internamente as skills `brandfy-*` instaladas no projeto.
+7. A pessoa usuária chama somente a skill `brandfy`; ela coordena internamente as skills `brandfy-*` instaladas no projeto.
 8. Não trate busca de nome, domínio ou marca como garantia jurídica.
 9. Exporte logo em SVG e PNG, com variações para fundos claros, escuros,
    monocromáticos e espaços compactos.

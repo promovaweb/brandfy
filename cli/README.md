@@ -2,7 +2,7 @@
 
 O pacote `@promovaweb/brandfy` instala e mantém o sistema de skills no projeto
 consumidor. A conversa sobre a marca acontece exclusivamente na skill
-`$brandfy`; o CLI não expõe atalhos para especialistas, geradores ou auditorias.
+a skill `brandfy`; o CLI não expõe atalhos para especialistas, geradores ou auditorias.
 
 ## Instalação
 
@@ -29,7 +29,7 @@ O diretório usado por `update` e `doctor` é o projeto atual. Para instalar em
 outro local, informe esse caminho somente no comando `install`, como em
 `brandfy install ../meu-projeto`.
 
-Depois de `brandfy install .`, abra o agente e use apenas `$brandfy`. A skill
+Depois de `brandfy install .`, abra o agente e use apenas a skill `brandfy`. A skill
 orquestradora chama `brandfy-setup`, `brandfy-mvp` e as demais especialistas na
 ordem adequada.
 

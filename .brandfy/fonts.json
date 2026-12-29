@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "families": [
+    {
+      "role": "heading",
+      "name": "Manrope",
+      "fallback": "system-ui, -apple-system, sans-serif",
+      "source": "Google Fonts",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "brand/fonts/OFL-Manrope.txt",
+      "files": [
+        {
+          "file": "manrope-latin.woff2",
+          "format": "woff2",
+          "style": "normal",
+          "weight": "200 800"
+        }
+      ]
+    },
+    {
+      "role": "body",
+      "name": "Inter",
+      "fallback": "system-ui, -apple-system, sans-serif",
+      "source": "Google Fonts",
+      "license": "SIL Open Font License 1.1",
+      "licenseFile": "brand/fonts/OFL-Inter.txt",
+      "files": [
+        {
+          "file": "inter-latin.woff2",
+          "format": "woff2",
+          "style": "normal",
+          "weight": "100 900"
+        }
+      ]
+    }
+  ]
+}

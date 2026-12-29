@@ -36,6 +36,11 @@ description: Exporta e organiza variações de logo em SVG e PNG. Use para gerar
 6. Inspecionar bordas, transparência, nitidez, proporção e leitura no tamanho
    mínimo.
 
+O exportador desenha o SVG com o Chrome ou o Chromium da máquina e usa o
+ImageMagick para reduzir. Sem Chrome, ele segue só com o ImageMagick e avisa
+quando o logo tem linhas, que podem sumir no PNG. Informe outro navegador na
+variável `BRANDFY_CHROME`.
+
 O argumento `--font` é opcional. Use uma fonte TTF ou OTF local quando os SVGs
 mantiverem o wordmark como texto editável.
 

@@ -30,7 +30,9 @@ O `install` instala as 19 skills e prepara a estrutura do projeto:
 - deixa `brand/README.md` como índice e cria os diretórios esperados;
 - atualiza o bloco do `AGENTS.md`.
 
-A conversa de marca começa depois disso com a skill `$brandfy`.
+As skills ficam disponíveis no Claude Code (`.claude/skills/`), no Codex, no
+Antigravity CLI e no OpenCode (`.agents/skills/`). A conversa de marca começa
+depois disso com a skill `brandfy`.
 
 Quando uma nova versão do Brandfy for publicada, use:
 

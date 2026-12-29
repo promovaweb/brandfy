@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-07-31T10:59:40.185Z",
+  "generatedAt": "2026-12-29T19:50:20.718Z",
   "assets": [
     {
       "path": "logo/svg/icon-dark.svg",
       "format": "svg",
       "role": "icon-dark",
-      "width": 512,
-      "height": 512,
+      "width": 64,
+      "height": 64,
       "sha256": "42c50462a6892150048af602e19752f905e632cb522d308f5e5385a76205b4ec"
     },
     {
@@ -16,7 +16,7 @@
       "role": "icon-dark",
       "width": 16,
       "height": 16,
-      "sha256": "43d950cbeb7a7b0b7ff6c469aafb30251b49b8d9dd8e2ad5fecccbcb1c3b56e9"
+      "sha256": "1ca2fb6a14514ca2c0cdab2944646809cfde51df414679cf23122534dcfa1b16"
     },
     {
       "path": "logo/png/icon-dark-32w.png",
@@ -24,7 +24,7 @@
       "role": "icon-dark",
       "width": 32,
       "height": 32,
-      "sha256": "7c82f8ad51e4821edc894051209e31bd91d38162e88900ada3abed5b9b22bea5"
+      "sha256": "da0539df62bbc158aa7b98df2f75ab12275debdc212cd7d502d1657b9ed50b16"
     },
     {
       "path": "logo/png/icon-dark-48w.png",
@@ -32,7 +32,7 @@
       "role": "icon-dark",
       "width": 48,
       "height": 48,
-      "sha256": "7a735624c6b4255f29a5dcc3c2833f39ee5ec6f802b474865c863cdeb8060bf9"
+      "sha256": "2f01e90c09cdc9a0992837e3942abae6ad239f1092fc0066278fb32c37964a27"
     },
     {
       "path": "logo/png/icon-dark-180w.png",
@@ -40,7 +40,7 @@
       "role": "icon-dark",
       "width": 180,
       "height": 180,
-      "sha256": "deecac01f5109324f5a2b6ed453546a4a790b49d412d0bd31f70195f166191dc"
+      "sha256": "61e7379055784b4db28f50a1f27f90977049fcba448ecf8569be868081818f88"
     },
     {
       "path": "logo/png/icon-dark-192w.png",
@@ -48,7 +48,7 @@
       "role": "icon-dark",
       "width": 192,
       "height": 192,
-      "sha256": "9ee9a67f6f793f600c110a3cf8d0b401937454098bcfdb9193486b2303d76d42"
+      "sha256": "f4b181d00001720322f750facd7359b38c284241c06c3f8aa8b4b324828e0fd9"
     },
     {
       "path": "logo/png/icon-dark-512w.png",
@@ -56,14 +56,14 @@
       "role": "icon-dark",
       "width": 512,
       "height": 512,
-      "sha256": "8b8e89ad5dc11562f6ecba9314d9a350338128597e60ef5ed78ef5f30471853c"
+      "sha256": "779bd79cd0a4520018ba4757330aca8f470482b08257687da5706d3d60cbab75"
     },
     {
       "path": "logo/svg/icon-light.svg",
       "format": "svg",
       "role": "icon-light",
-      "width": 512,
-      "height": 512,
+      "width": 64,
+      "height": 64,
       "sha256": "0a66dcafbcfece897efae6077ecef9d1ef6135673e1ca44175f6809ac17955ae"
     },
     {
@@ -72,7 +72,7 @@
       "role": "icon-light",
       "width": 16,
       "height": 16,
-      "sha256": "4a53440c40d6717c3fd184bca043cf88cd828b8fef2678d967e5bf0936b4713c"
+      "sha256": "534d33748da86198935c1d007859806f8f9acfa34d8be04e5d2cd19f5944c409"
     },
     {
       "path": "logo/png/icon-light-32w.png",
@@ -80,7 +80,7 @@
       "role": "icon-light",
       "width": 32,
       "height": 32,
-      "sha256": "3318364d7e7144aba5baeae13d2d50670e135053be55acb31793415f635a32d5"
+      "sha256": "9fa59fadb914266a290adeb4fea669066e4013567076597820dd35650601d940"
     },
     {
       "path": "logo/png/icon-light-48w.png",
@@ -88,7 +88,7 @@
       "role": "icon-light",
       "width": 48,
       "height": 48,
-      "sha256": "fabbacf2dbdafe7e58093ab9471f0c744b3ce8f22f2b47350421b3bb3ddd9c0d"
+      "sha256": "63500200920194d4dd7f470a79102be03e0b811a261445232ce652d9b20b90f7"
     },
     {
       "path": "logo/png/icon-light-180w.png",
@@ -96,7 +96,7 @@
       "role": "icon-light",
       "width": 180,
       "height": 180,
-      "sha256": "428d455ae5be957eedd3bc27932fbc89a4fd6d3805c0cebbdbd93008f191349b"
+      "sha256": "8501bd1cb47a5275816af812cec87db0a2f4d20ce0c00004a5005246afa884dd"
     },
     {
       "path": "logo/png/icon-light-192w.png",
@@ -104,7 +104,7 @@
       "role": "icon-light",
       "width": 192,
       "height": 192,
-      "sha256": "0bfd638637e89bd11863472e1c155edc70da64e9c4b8a6bfe537726748b746ae"
+      "sha256": "09bf68c8ab1fcc6cf4565d597544c8435f91ca990b47041c1d9ee3c3bb8f8e9c"
     },
     {
       "path": "logo/png/icon-light-512w.png",
@@ -112,14 +112,14 @@
       "role": "icon-light",
       "width": 512,
       "height": 512,
-      "sha256": "04b027866c4025c68f396f9f4c2570c117d7b8323c3671fbf20b693c8ab432ad"
+      "sha256": "298f8a0f4f31dfd9b1274aeb2e59ad0331a104af4dae33086a91f4a2328080c4"
     },
     {
       "path": "logo/svg/icon.svg",
       "format": "svg",
       "role": "icon",
-      "width": 512,
-      "height": 512,
+      "width": 64,
+      "height": 64,
       "sha256": "8244687f38670119c80602e569e050e94a5a2b4ed4eea418683dc9ea36e6f99b"
     },
     {
@@ -128,7 +128,7 @@
       "role": "icon",
       "width": 16,
       "height": 16,
-      "sha256": "ec0ce51b2d8523ca77050c4191c5a2417392eb108cdf50f9a76019e0ea4f63fb"
+      "sha256": "bc093b7282e8bccd73e4a0c2e24f37a86ca23542b7bf45bef6d859cb13ade680"
     },
     {
       "path": "logo/png/icon-32w.png",
@@ -136,7 +136,7 @@
       "role": "icon",
       "width": 32,
       "height": 32,
-      "sha256": "f4c8ace8ee74ba9a9419b22acf049e2583948df0ed839dbd867cb18f48dbbb6f"
+      "sha256": "2397864c273fbda1f9771b9007457d46e0db872506064647204c1b348495063a"
     },
     {
       "path": "logo/png/icon-48w.png",
@@ -144,7 +144,7 @@
       "role": "icon",
       "width": 48,
       "height": 48,
-      "sha256": "80d5c4ca7abe63789c3b3e362e280c8f3c752eec36d479c4c9a8e4ae23fb4d02"
+      "sha256": "0c03c5c24e1976060827a8c000f1f027d2867ca8f99ba17a8ec57dfcccb6201a"
     },
     {
       "path": "logo/png/icon-180w.png",
@@ -152,7 +152,7 @@
       "role": "icon",
       "width": 180,
       "height": 180,
-      "sha256": "ae4e703a7c543e969729bacb47fe57faf0276ae561f4fa94e5f4abdbfbff9e22"
+      "sha256": "c0d44d15b2e306402cfd242e680246964a94704f52b0b278cb87dbde873481e6"
     },
     {
       "path": "logo/png/icon-192w.png",
@@ -160,7 +160,7 @@
       "role": "icon",
       "width": 192,
       "height": 192,
-      "sha256": "5edf696508cc39ac3dd268665b7f63e022900b43eaf98d00cf760510539decbd"
+      "sha256": "4fac495bf6392798417740c7962f03feecb45a8662b3db16014d399881070c4c"
     },
     {
       "path": "logo/png/icon-512w.png",
@@ -168,71 +168,71 @@
       "role": "icon",
       "width": 512,
       "height": 512,
-      "sha256": "28bded606e67f9bb73d3c023ada8c8daf3e91ed115e1cc9e6b5e30115eca8b77"
+      "sha256": "76a10f79e579463142c82a6c94f52269ba9fb494e665dc21dcb4e5e262ff84d0"
     },
     {
       "path": "logo/svg/logo-dark.svg",
       "format": "svg",
       "role": "logo-dark",
-      "width": 1200,
+      "width": 1038,
       "height": 320,
-      "sha256": "80fc717df171c19df17f58cb8041f89af300f8c0fb1cc6d980651e1bad694dd6"
+      "sha256": "6fdf56dde72fdb280908fdc8baf5b5c46b82a0e0b96d98ed3345bf8003c4bb7b"
     },
     {
       "path": "logo/png/logo-dark-512w.png",
       "format": "png",
       "role": "logo-dark",
       "width": 512,
-      "height": 137,
-      "sha256": "4158d5a5af9ecde5a0b398d502e0069e78c3494969804e8a590034e031ec4329"
+      "height": 158,
+      "sha256": "dd5db1e39d42fe134b681aeadea6fcea2c19e3bb5aabd9985e97153a01a66000"
     },
     {
       "path": "logo/png/logo-dark-1024w.png",
       "format": "png",
       "role": "logo-dark",
       "width": 1024,
-      "height": 273,
-      "sha256": "519593b4aa71fa19b65c98a8cf5e8e8c7d160a89eb33b39b257d885ae478382a"
+      "height": 316,
+      "sha256": "e059cebb6fdb99901f555a32611749c8af5b5e4aa71f86e2660820633ae67d73"
     },
     {
       "path": "logo/png/logo-dark-2048w.png",
       "format": "png",
       "role": "logo-dark",
       "width": 2048,
-      "height": 546,
-      "sha256": "1b9a60a1cb42613b971311bd6377faa61ff083e49d50a769121e55a1907d16d1"
+      "height": 631,
+      "sha256": "551a4c93f668dfb2a49b5dd10552bd2b10dfb391b72d11a6ed6734527897f173"
     },
     {
       "path": "logo/svg/logo-light.svg",
       "format": "svg",
       "role": "logo-light",
-      "width": 1200,
+      "width": 1038,
       "height": 320,
-      "sha256": "a8303bc25f98f7c5eb16dd666c6d163450d6fb6890e31bee92762a66e68dfc2d"
+      "sha256": "55c561d60cc14573fd98374f353cc3e4ae1a1b51fcb3d5793487e1eb26def99b"
     },
     {
       "path": "logo/png/logo-light-512w.png",
       "format": "png",
       "role": "logo-light",
       "width": 512,
-      "height": 137,
-      "sha256": "7f61b0128230ba33ddf2e3ac14fd1ac551d4c6ac3693d23a770680c0c95f9775"
+      "height": 158,
+      "sha256": "21e7ad889e31ce80b0d5f336194bdb13c24cf930a486cf472f2930a64b4adc37"
     },
     {
       "path": "logo/png/logo-light-1024w.png",
       "format": "png",
       "role": "logo-light",
       "width": 1024,
-      "height": 273,
-      "sha256": "7f32760ab7273080a77defbd01a2e0439e0bec64125ce0500a6eddb61b24f478"
+      "height": 316,
+      "sha256": "67a75bf7ebfe2bf619d1f7443eee260183e4d1a190d3793342bf51b56ea2c006"
     },
     {
       "path": "logo/png/logo-light-2048w.png",
       "format": "png",
       "role": "logo-light",
       "width": 2048,
-      "height": 546,
-      "sha256": "2abffe2dc1ff0812b481626feae7e76ef03ad9b63799de1e13d6b549d4e6ad2d"
+      "height": 631,
+      "sha256": "a8ec4bf3f9a90581c7e186bce81c6d9a0ff2846415907316eba7964393fe4fe5"
     }
   ]
 }

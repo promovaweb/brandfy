@@ -1,7 +1,7 @@
 /**
  * Implementa a interface pública mínima do CLI do Brandfy.
  *
- * A conversa de marca acontece na skill `$brandfy`. O CLI somente instala,
+ * A conversa de marca acontece na skill `brandfy`. O CLI somente instala,
  * atualiza e diagnostica o sistema no projeto consumidor.
  */
 
@@ -20,7 +20,16 @@ const packageManifest = JSON.parse(
 );
 
 export const DEFAULT_SOURCE = "promovaweb/brandfy";
-export const DEFAULT_AGENT = "codex";
+/**
+ * Agentes que recebem as skills: o Claude Code lê `.claude/skills/`; o Codex,
+ * o Antigravity CLI e o OpenCode leem `.agents/skills/`.
+ */
+export const DEFAULT_AGENTS = Object.freeze([
+  "claude-code",
+  "codex",
+  "antigravity-cli",
+  "opencode",
+]);
 
 const HELP = `Brandfy ${packageManifest.version}
 
@@ -36,7 +45,8 @@ Opções:
   --json                   Emite o diagnóstico em JSON
   --help                   Mostra esta ajuda
 
-Depois da instalação, converse somente com a skill $brandfy.
+Depois da instalação, converse somente com a skill brandfy
+(Claude Code, Codex, Antigravity CLI ou OpenCode).
 `;
 
 function parseArguments(argv) {
@@ -72,8 +82,7 @@ async function installSkills(runner, project, label) {
   const result = await runner.runSkills([
     "add",
     DEFAULT_SOURCE,
-    "--agent",
-    DEFAULT_AGENT,
+    ...DEFAULT_AGENTS.flatMap((agent) => ["--agent", agent]),
     "--skill",
     "*",
     "-y",

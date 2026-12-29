@@ -1,45 +1,50 @@
 {
   "schema_version": 1,
-  "version": "1.4.4",
-  "edition": "v1.4.4",
-  "generated_at": "2026-11-23T01:50:14.124503Z",
-  "source_sha256": "e7d6dca56eadefd6d931e0a6baeeb21161f367b43100ecd84b8d10aadd7a450c",
+  "version": "1.5.0",
+  "edition": "v1.5.0",
+  "generated_at": "2026-12-29T19:52:07.051791Z",
+  "source_sha256": "aff254fb887d42bf2f2b8168857a03d7101b7bf66b0ecfb67bbc550b28a85898",
   "sources": [
-    ".ebook/build-ebook.sh",
-    ".ebook/epub.css",
-    ".ebook/external-links.lua",
-    ".ebook/metadata.yaml",
-    ".ebook/pdf.css",
     "brand/logo/icon.png",
-    "brand/pdf/fonts/OFL-Inter.txt",
-    "brand/pdf/fonts/OFL-Manrope.txt",
     "brand/pdf/fonts/inter-latin.woff2",
     "brand/pdf/fonts/manrope-latin.woff2",
+    "brand/pdf/fonts/OFL-Inter.txt",
+    "brand/pdf/fonts/OFL-Manrope.txt",
     "brand/pdf/template.html",
-    "docs/user/README.md",
     "docs/user/agentes.md",
     "docs/user/ativos-digitais.md",
     "docs/user/auditoria.md",
     "docs/user/brand.md",
     "docs/user/conceitos.md",
     "docs/user/descoberta.md",
+    "docs/user/imagens/guia-celular.png",
+    "docs/user/imagens/guia-pdf.png",
+    "docs/user/imagens/guia-web.png",
+    "docs/user/imagens/opcoes-de-fonte.png",
+    "docs/user/imagens/pecas.png",
     "docs/user/instalacao.md",
     "docs/user/manual-e-pdf.md",
     "docs/user/primeira-marca.md",
     "docs/user/reading-order.txt",
+    "docs/user/README.md",
     "docs/user/sistema-de-marca.md",
     "docs/user/skills.md",
     "docs/user/solucao-de-problemas.md",
+    ".ebook/build-ebook.sh",
+    ".ebook/epub.css",
+    ".ebook/external-links.lua",
+    ".ebook/metadata.yaml",
+    ".ebook/pdf.css",
     "ebooks/VERSION"
   ],
   "artifacts": {
     "pdf": {
-      "file": "Brandfy-Guia-do-Usuario-v1.4.4.pdf",
-      "sha256": "458ec3f99a8d3e97675df71b0b500b2a297df0133a2550234ce5aacd57c66562"
+      "file": "Brandfy-Guia-do-Usuario-v1.5.0.pdf",
+      "sha256": "5b560b32f2918e7c41ff44e1e80be2c7764b4f797b8c9cbcafb6e0225630d1c4"
     },
     "epub": {
-      "file": "Brandfy-Guia-do-Usuario-v1.4.4.epub",
-      "sha256": "242584a8ab50aab124097635d7eb5e2218025c1e26f90675eb8fdabfcb9f1a78"
+      "file": "Brandfy-Guia-do-Usuario-v1.5.0.epub",
+      "sha256": "fbfe411bd7d1e43555c3d6ede51ded80e5d9db8241bb6c7bbc782d80cf2240eb"
     }
   }
 }

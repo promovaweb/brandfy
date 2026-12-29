@@ -1,0 +1,2142 @@
+<!doctype html><html lang="pt-BR" class="web"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Guia da marca Brandfy</title><style>
+:root{--papel:#FFFFFF;--suave:#F2F8F9;--tinta:#001117;--tinta2:#2D4C58;--linha:#C9D6DC;--fundo:#00161E;--claro:#F2F8F9;--claro2:#B2C6CE;--acento:#FC5C7A;--sobre-acento:#001117;--secundaria:#5EEDE1;--sobre-secundaria:#001117;--foco:#15626A;--sobre-foco:#F2F8F9;--foco-d:#5EEDE1;--risco-voz:#FC5C7A;--acento-trama:#9F1E41;--ft:"Marca Titulo", system-ui, -apple-system, sans-serif;--fc:"Marca Texto", system-ui, -apple-system, sans-serif;--fw-tit:800;--s1:8px;--s2:16px;--s3:24px;--s4:40px;--s5:64px;--s6:96px;--raio:14px;}
+@font-face{font-family:"Marca Titulo";src:url("fontes/manrope-latin.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap;}
+@font-face{font-family:"Marca Texto";src:url("fontes/inter-latin.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap;}
+/**
+ * Folha de estilo do guia da marca (web responsiva e PDF 16:9).
+ *
+ * Todas as cores e famílias tipográficas vêm de variáveis CSS calculadas a
+ * partir de brand/colors/palette.json e .brandfy/fonts.json.
+ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  font: 400 17px/1.55 var(--fc);
+  color: var(--tinta);
+  background: var(--papel);
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+button {
+  font: inherit;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+figure {
+  min-width: 0;
+}
+
+i {
+  display: block;
+  font-style: normal;
+}
+
+h1,
+h2,
+h3,
+dt,
+.promessa,
+.tit,
+.falas p,
+.ph {
+  font-family: var(--ft);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+
+.ph {
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.035em;
+}
+
+h1,
+h2 {
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 3px;
+}
+
+.escuro :focus-visible {
+  outline-color: var(--foco-d);
+}
+
+.so-leitor {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+section {
+  position: relative;
+  padding: var(--pad);
+  display: flex;
+  flex-direction: column;
+}
+
+.claro {
+  background: var(--papel);
+  color: var(--tinta);
+}
+
+.suave {
+  background: var(--suave);
+  color: var(--tinta);
+}
+
+.escuro {
+  background: var(--fundo);
+  color: var(--claro);
+}
+
+.acento {
+  background: var(--acento);
+  color: var(--sobre-acento);
+}
+
+.secundaria {
+  background: var(--secundaria);
+  color: var(--sobre-secundaria);
+}
+
+h2 {
+  font-size: var(--h2);
+  max-width: 20ch;
+}
+
+h3 {
+  font-size: var(--h3);
+}
+
+p,
+dd,
+li,
+td {
+  font-size: var(--p);
+}
+
+/* Selo de rascunho quando gerado com --draft */
+.selo-rascunho {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  z-index: 4;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--fundo);
+  color: var(--claro);
+  border: 1px solid var(--claro2);
+  font: 700 14px/1 var(--ft);
+}
+
+.escuro .selo-rascunho {
+  background: var(--papel);
+  color: var(--tinta);
+  border-color: var(--linha);
+}
+
+/* Capa */
+.capa {
+  overflow: clip;
+  justify-content: flex-end;
+}
+
+.capa-logo {
+  position: absolute;
+  top: var(--pad);
+  left: var(--pad);
+  z-index: 2;
+  max-width: min(var(--lg-max), 58%);
+  height: var(--lg-h);
+  display: flex;
+  align-items: center;
+}
+
+.capa.sem-simbolo .capa-logo {
+  max-width: min(var(--lg-max-solo), 78%);
+}
+
+.capa-logo svg {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.capa h1 {
+  font-size: var(--h1);
+  max-width: 7ch;
+  position: relative;
+  z-index: 1;
+}
+
+.capa .lede {
+  color: var(--claro2);
+  max-width: 30ch;
+  margin-top: var(--s3);
+  font-size: var(--h3);
+  line-height: 1.4;
+  position: relative;
+  z-index: 1;
+}
+
+.capa-b {
+  position: absolute;
+  right: -6%;
+  top: -9%;
+  width: auto;
+  height: 122%;
+  aspect-ratio: 1;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.capa-b svg {
+  height: 100%;
+  width: 100%;
+}
+
+/* Promessa */
+.essencia {
+  justify-content: center;
+  gap: var(--s5);
+}
+
+.promessa {
+  font-size: var(--h2x);
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  max-width: 20ch;
+  text-wrap: balance;
+}
+
+/* Missão e visão */
+.missao {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s6);
+  align-content: center;
+}
+
+.missao.uma-coluna {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.missao p {
+  font-size: var(--h3);
+  line-height: 1.5;
+  margin-top: var(--s3);
+  max-width: 32ch;
+  color: var(--tinta2);
+}
+
+/* Valores e tom por situação */
+.valores {
+  gap: var(--s4);
+  justify-content: space-between;
+}
+
+.valores dl {
+  display: grid;
+}
+
+.valores dl div {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--s4);
+  align-items: baseline;
+  padding: var(--s3) 0;
+  border-top: 1px solid var(--linha);
+}
+
+dt {
+  font-weight: var(--fw-tit, 800);
+  font-size: var(--h2v);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+dd {
+  color: var(--tinta2);
+}
+
+/* Logo principal */
+section.logo {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+section.logo.uma-metade {
+  grid-template-columns: 1fr;
+}
+
+.meio {
+  padding: var(--pad);
+  display: grid;
+  place-items: center;
+  position: relative;
+  min-height: 60dvh;
+}
+
+.meio svg {
+  width: auto;
+  height: auto;
+  max-width: min(660px, 100%);
+  max-height: 160px;
+}
+
+.meio p {
+  position: absolute;
+  left: var(--pad);
+  bottom: var(--pad);
+}
+
+/* Espaçamento de seções compostas */
+.versoes,
+.erros,
+.espaco,
+.escalas,
+.voz,
+.arquivos,
+.exemplos {
+  gap: var(--s4);
+}
+
+/* Versões do logo */
+.vers {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s4);
+  flex: 1;
+}
+
+.vers.duas-versoes {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.vers.uma-versao {
+  grid-template-columns: minmax(0, 420px);
+}
+
+.vers figure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.vers div {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  border-radius: var(--raio);
+  padding: var(--s4);
+  min-height: 240px;
+}
+
+.vers svg {
+  width: min(200px, 100%);
+  height: auto;
+  max-height: 200px;
+}
+
+figcaption {
+  font-size: var(--p);
+}
+
+figcaption b,
+.mins b {
+  display: block;
+  font-family: var(--ft);
+}
+
+/* Espaço livre */
+.espaco {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--s6);
+  align-content: center;
+  align-items: center;
+}
+
+.espaco p {
+  margin-top: var(--s3);
+  max-width: 30ch;
+  font-size: var(--h3);
+  line-height: 1.5;
+  color: var(--tinta2);
+}
+
+.livre {
+  width: min(100%, var(--livre));
+  justify-self: end;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--acento-trama) 0 2px,
+    transparent 2px 10px
+  );
+  border: 1px solid var(--acento-trama);
+  padding: calc(min(100%, var(--livre)) * 0.1);
+}
+
+.livre > div {
+  background: var(--papel);
+  display: grid;
+  place-items: center;
+}
+
+.livre.livre-wordmark > div {
+  padding: var(--s4);
+}
+
+.livre > div svg {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+}
+
+/* Tamanho mínimo */
+.tamanho {
+  justify-content: space-between;
+  gap: var(--s5);
+}
+
+.mins {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--s5);
+  align-content: end;
+}
+
+.mins > div {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s4);
+  align-items: end;
+}
+
+.mins span {
+  display: flex;
+  align-items: flex-end;
+  min-height: 44px;
+  max-width: 100%;
+}
+
+.mins span svg {
+  width: 100%;
+  height: auto;
+}
+
+.mins b {
+  font-size: var(--h2);
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.03em;
+}
+
+/* Usos errados */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s4);
+  flex: 1;
+}
+
+.grade figure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.erros .grade figure > div {
+  background: var(--papel);
+  flex: 1;
+  display: grid;
+  place-items: center;
+  border-radius: var(--raio);
+  min-height: 190px;
+  padding: var(--s3);
+  overflow: clip;
+}
+
+.erros .grade figure.erro-fundo > div {
+  background: var(--fundo);
+}
+
+.grade i {
+  width: 86%;
+  max-height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grade i svg {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 112px;
+}
+
+.sombra {
+  filter: drop-shadow(5px 7px 4px var(--tinta2));
+}
+
+.contorno path,
+.contorno rect,
+.contorno circle,
+.contorno polygon {
+  stroke: var(--tinta);
+  stroke-width: 2.4;
+  paint-order: stroke;
+  stroke-linejoin: round;
+}
+
+/* Mosaico de cores principais */
+section.cores {
+  padding: 0;
+}
+
+.mosaico {
+  display: grid;
+  flex: 1;
+  min-height: 92dvh;
+}
+
+.mosaico.qtd-5 {
+  grid-template-columns: 2.2fr 1.5fr 1fr;
+  grid-template-rows: 1.7fr 1fr;
+}
+
+.mosaico.qtd-5 .c1 {
+  grid-row: 1 / 3;
+}
+
+.mosaico.qtd-5 .c4 {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.mosaico.qtd-5 .c5 {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.mosaico.qtd-4 {
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 1.4fr 1fr;
+}
+
+.mosaico.qtd-4 .c1 {
+  grid-row: 1 / 3;
+}
+
+.mosaico.qtd-4 .c2 {
+  grid-column: 2 / 4;
+}
+
+.mosaico.qtd-3 {
+  grid-template-columns: 2fr 1.2fr;
+  grid-template-rows: 1.4fr 1fr;
+}
+
+.mosaico.qtd-3 .c1 {
+  grid-row: 1 / 3;
+}
+
+.mosaico.qtd-2 {
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: 1fr;
+}
+
+.mosaico.qtd-1 {
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+.mosaico.qtd-multi {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+}
+
+.cor {
+  padding: var(--padc);
+  display: flex;
+  flex-direction: column;
+}
+
+.cor b {
+  font: var(--fw-tit, 800) var(--h2v)/1.05 var(--ft);
+  letter-spacing: -0.03em;
+}
+
+.cor .uso {
+  margin-top: var(--s1);
+  font-size: var(--p);
+}
+
+.cor .cod {
+  margin-top: auto;
+  padding-top: var(--s3);
+  font-size: var(--p);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Escalas de tons */
+.esc {
+  display: grid;
+  gap: var(--s4);
+  margin-block: auto;
+}
+
+.escala {
+  display: grid;
+  gap: var(--s1);
+}
+
+.escala > div {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 11), minmax(0, 1fr));
+}
+
+.escala button {
+  padding: var(--s2) var(--s1);
+  display: grid;
+  gap: var(--s1);
+  font-size: 13px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.escala button:first-child {
+  border-radius: var(--raio) 0 0 var(--raio);
+}
+
+.escala button:last-child {
+  border-radius: 0 var(--raio) var(--raio) 0;
+}
+
+/* Combinações de contraste */
+.contraste {
+  justify-content: space-between;
+}
+
+.contraste h2 {
+  margin-bottom: var(--s4);
+}
+
+.contraste .pares {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s3);
+  flex: 1;
+}
+
+.contraste .par {
+  padding: var(--s4);
+  border-radius: var(--raio);
+  box-shadow: inset 0 0 0 1px var(--linha);
+  display: grid;
+  gap: var(--s1);
+  align-content: space-between;
+  min-height: 190px;
+}
+
+.par b {
+  font: 800 var(--h3)/1.2 var(--ft);
+}
+
+/* Tipografia */
+.letra {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: var(--s6);
+  align-content: center;
+  align-items: center;
+}
+
+.ex {
+  display: block;
+  font-size: var(--aa);
+  line-height: 0.95;
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.05em;
+}
+
+.letra p {
+  margin-top: var(--s3);
+  font-size: var(--h3);
+  line-height: 1.45;
+}
+
+.f-tit .ex,
+.f-tit h2,
+.f-tit .abc,
+.f-tit .pesos {
+  font-family: var(--ft);
+}
+
+.f-txt .ex,
+.f-txt h2,
+.f-txt .abc,
+.f-txt .pesos {
+  font-family: var(--fc);
+}
+
+.f-txt .ex {
+  font-weight: 500;
+}
+
+.letra .abc {
+  font-size: var(--p);
+  overflow-wrap: anywhere;
+}
+
+.pesos {
+  display: flex;
+  gap: var(--s4);
+  flex-wrap: wrap;
+}
+
+/* Hierarquia */
+.hierarquia {
+  justify-content: center;
+  gap: var(--s5);
+}
+
+.hierarquia > div {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: baseline;
+  gap: var(--s4);
+}
+
+.hierarquia b {
+  display: block;
+  font-family: var(--ft);
+}
+
+.hierarquia p:first-child {
+  font-size: var(--p);
+  color: var(--tinta2);
+}
+
+.hierarquia p:last-child {
+  font-size: calc(var(--z) * var(--k));
+  line-height: 1.2;
+}
+
+.hierarquia .tit {
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.03em;
+}
+
+/* Voz */
+.voz {
+  justify-content: center;
+}
+
+.falas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: var(--s6);
+}
+
+.falas p {
+  font-size: var(--h2);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-top: var(--s4);
+}
+
+.falas > div:first-child p {
+  color: var(--claro2);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--risco-voz);
+}
+
+.falas h3 {
+  color: var(--foco-d);
+}
+
+/* Peças de exemplo por canal (HTML + CSS com unidades cqw) */
+.exemplos {
+  gap: var(--s5);
+}
+
+.fila {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+  width: 100%;
+  max-width: var(--mw, none);
+}
+
+.fila figure {
+  min-width: 0;
+}
+
+.fila figcaption {
+  margin-top: var(--s2);
+}
+
+.escuro .fila figcaption {
+  color: var(--claro2);
+}
+
+.peca-gatilho {
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  border-radius: 10px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.web .peca-gatilho:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.pdf .peca-gatilho {
+  cursor: default;
+}
+
+.peca {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--w) / var(--h);
+  container-type: inline-size;
+  overflow: hidden;
+  border-radius: 10px;
+  font-family: var(--fc);
+  line-height: 1.25;
+  text-align: left;
+  user-select: none;
+}
+
+.peca-in {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+:where(.peca-in) p,
+:where(.peca-in) li {
+  font-size: inherit;
+}
+
+.peca-borda {
+  box-shadow: inset 0 0 0 1px var(--linha);
+}
+
+.peca svg {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.p-simb-g > svg,
+.p-simb-p > svg,
+.p-simb-story > svg,
+.p-simb-aviso > svg,
+.p-vid-dir > svg,
+.p-simb-canto > svg,
+.p-em-dir > svg,
+.p-em-simb > svg,
+.p-cd-simb > svg,
+.p-site-caixa > svg,
+.p-app-simb > svg,
+.p-avatar-inner > svg,
+.p-car-centro > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.p-rodape-logo > svg,
+.p-rodape-logo-vid > svg,
+.p-em-logo > svg,
+.p-a4-logo > svg,
+.p-env-logo > svg,
+.p-site-logo > svg {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+}
+
+.p-cd-logo > svg,
+.p-car-logo > svg {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+
+/* Logo longo (> 6:1) ocupa até 80% da largura da peça; em colunas laterais respeita 100% da coluna */
+.p-rodape-logo.p-logo-longo,
+.p-a4-logo.p-logo-longo,
+.p-env-logo.p-logo-longo,
+.p-cd-logo.p-logo-longo {
+  width: 80cqw;
+  max-width: 80cqw;
+  height: auto;
+}
+
+.p-rodape-logo-vid.p-logo-longo,
+.p-em-logo.p-logo-longo {
+  width: 100%;
+  max-width: min(80cqw, 100%);
+  height: auto;
+}
+
+.p-rodape-logo.p-logo-longo > svg,
+.p-rodape-logo-vid.p-logo-longo > svg,
+.p-em-logo.p-logo-longo > svg,
+.p-a4-logo.p-logo-longo > svg,
+.p-env-logo.p-logo-longo > svg,
+.p-cd-logo.p-logo-longo > svg {
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+
+.p-logo-so-simb {
+  width: 11cqw;
+  height: 11cqw;
+  max-width: 11cqw;
+}
+
+.p-rodape-logo-vid.p-logo-so-simb,
+.p-em-logo.p-logo-so-simb {
+  width: 8.5cqw;
+  height: 8.5cqw;
+  max-width: 8.5cqw;
+}
+
+.p-site-logo.p-logo-so-simb {
+  width: 4.8cqw;
+  height: 4.8cqw;
+  max-width: 4.8cqw;
+}
+
+.p-logo-so-simb > svg {
+  width: 100%;
+  height: 100%;
+}
+
+.peca .p-tit {
+  font-family: var(--ft);
+  font-weight: var(--fw-tit, 800);
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+  margin: 0;
+}
+
+.peca .p-sub {
+  font-family: var(--fc);
+  line-height: 1.35;
+  overflow-wrap: break-word;
+  margin: 0;
+}
+
+.peca-nome-texto {
+  font-family: var(--ft);
+  font-weight: var(--fw-tit, 800);
+  font-size: 5.4cqw;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.peca-mono {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  aspect-ratio: 1;
+  border-radius: 22%;
+  font-family: var(--ft);
+  font-weight: var(--fw-tit, 800);
+  font-size: 58%;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.peca-mono-redondo {
+  border-radius: 50%;
+}
+
+/* Posts e carrossel (4:5) */
+.peca-post-destaque,
+.peca-post-frase,
+.peca-post-faixas,
+.peca-post-letra,
+.peca-car-mid {
+  padding: 8.5cqw;
+  justify-content: space-between;
+  gap: 5cqw;
+}
+
+.p-topo {
+  min-width: 0;
+}
+
+.p-simb-g {
+  width: 44cqw;
+  height: 44cqw;
+  display: flex;
+  align-items: flex-end;
+  font-size: 44cqw;
+}
+
+.p-simb-p {
+  width: 15cqw;
+  height: 15cqw;
+  display: flex;
+  align-items: flex-end;
+  font-size: 15cqw;
+}
+
+.p-rodape-logo {
+  height: 11cqw;
+  max-width: 56cqw;
+  display: flex;
+  align-items: flex-end;
+}
+
+.p-rodape-logo svg {
+  max-height: 100%;
+  max-width: 100%;
+}
+
+.p-faixas {
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  height: 39cqw;
+  width: 100%;
+  border-radius: 1.4cqw;
+  overflow: hidden;
+}
+
+.peca-post-letra {
+  justify-content: space-between;
+  gap: 3cqw;
+}
+
+.p-aa {
+  font-family: var(--ft);
+  font-weight: var(--fw-tit, 800);
+  font-size: 54cqw;
+  line-height: 0.88;
+  letter-spacing: -0.05em;
+}
+
+.p-base-letra {
+  display: flex;
+  flex-direction: column;
+  gap: 4.5cqw;
+}
+
+.peca-car-mid {
+  justify-content: space-between;
+}
+
+.p-car-centro {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  padding: 4cqw 0;
+  font-size: 44cqw;
+}
+
+.p-car-centro > svg,
+.p-car-centro > .peca-mono {
+  width: 50cqw;
+  height: 50cqw;
+}
+
+.p-car-logo {
+  width: 82cqw;
+  max-height: 24cqw;
+  display: grid;
+  place-items: center;
+}
+
+/* Stories (9:16) */
+.peca-story-anuncio,
+.peca-story-lista,
+.peca-story-pergunta,
+.peca-story-aviso {
+  padding: 18cqw 8.5cqw 14cqw;
+  justify-content: space-between;
+  gap: 7cqw;
+}
+
+.p-simb-story {
+  width: 48cqw;
+  height: 48cqw;
+  display: flex;
+  align-items: flex-end;
+  font-size: 48cqw;
+}
+
+.p-story-bloco {
+  display: flex;
+  flex-direction: column;
+  gap: 7cqw;
+}
+
+.p-lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3.2cqw;
+  font-size: 4.8cqw;
+  line-height: 1.35;
+}
+
+.p-opcoes {
+  display: flex;
+  flex-direction: column;
+  gap: 4cqw;
+  margin-block: auto;
+}
+
+.p-opcao {
+  display: flex;
+  align-items: center;
+  padding: 4.8cqw 7cqw;
+  border-radius: 999px;
+  font-family: var(--ft);
+  font-weight: 700;
+  font-size: 6cqw;
+  line-height: 1.15;
+}
+
+.p-simb-aviso {
+  width: 56cqw;
+  height: 56cqw;
+  margin-inline: auto;
+  display: grid;
+  place-items: center;
+  font-size: 56cqw;
+}
+
+/* Capas de vídeo e slides (16:9) */
+.peca-video-simbolo {
+  padding: 6.5cqw;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 5cqw;
+}
+
+.p-vid-esq {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4cqw;
+}
+
+.p-rodape-logo-vid {
+  height: 7.5cqw;
+  max-width: 34cqw;
+  display: flex;
+  align-items: flex-end;
+}
+
+.p-vid-dir {
+  width: 26cqw;
+  display: grid;
+  place-items: center;
+  flex: none;
+  font-size: 26cqw;
+}
+
+.peca-video-titulo {
+  padding: 6.5cqw;
+  justify-content: center;
+}
+
+.peca-video-titulo .p-tit {
+  max-width: 78%;
+}
+
+.p-simb-canto {
+  position: absolute;
+  right: 6cqw;
+  bottom: 6cqw;
+  width: 13cqw;
+  height: 13cqw;
+  display: grid;
+  place-items: center;
+  font-size: 13cqw;
+}
+
+.peca-slide-abertura {
+  padding: 7cqw;
+  justify-content: space-between;
+}
+
+.peca-slide-conteudo {
+  padding: 6.5cqw;
+  justify-content: space-between;
+  gap: 4.5cqw;
+}
+
+.p-blocos-cor {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.8cqw;
+  flex: 1;
+  align-items: stretch;
+}
+
+.p-blocos-cor > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8cqw;
+  min-width: 0;
+}
+
+.p-bloco-swatch {
+  flex: 1;
+  border-radius: 1cqw;
+  min-height: 16cqw;
+}
+
+.p-bloco-leg {
+  font-size: 2.7cqw;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+/* Email (1200 x 520) */
+.peca-email-topo {
+  padding: 5cqw 5.5cqw;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 4cqw;
+}
+
+.p-em-esq {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3cqw;
+}
+
+.p-em-logo {
+  height: 7.5cqw;
+  max-width: 34cqw;
+  display: flex;
+  align-items: center;
+}
+
+.p-em-dir {
+  width: 22cqw;
+  display: grid;
+  place-items: center;
+  flex: none;
+  font-size: 22cqw;
+}
+
+.peca-email-assina {
+  padding: 6cqw;
+  flex-direction: row;
+  align-items: center;
+  gap: 5.5cqw;
+}
+
+.p-em-simb {
+  width: 21cqw;
+  height: 21cqw;
+  flex: none;
+  display: grid;
+  place-items: center;
+  font-size: 21cqw;
+}
+
+.p-em-dados {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2cqw;
+}
+
+.p-em-dados .p-sub {
+  font-size: 3.1cqw;
+}
+
+/* Cartão de visita (1050 x 600) */
+.peca-cartao-frente {
+  padding: 8cqw;
+  align-items: center;
+  justify-content: center;
+}
+
+.p-cd-logo {
+  width: 62cqw;
+  max-height: 22cqw;
+  display: grid;
+  place-items: center;
+}
+
+.peca-cartao-verso {
+  padding: 7.5cqw;
+  justify-content: space-between;
+  gap: 4cqw;
+}
+
+.p-cd-topo {
+  display: flex;
+  flex-direction: column;
+  gap: 1cqw;
+}
+
+.p-cd-topo .p-sub {
+  font-size: 3.2cqw;
+}
+
+.p-cd-base {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 4cqw;
+}
+
+.p-cd-contatos {
+  font-size: 2.9cqw;
+  line-height: 1.45;
+  min-width: 0;
+}
+
+.p-cd-contatos p {
+  margin: 0;
+  font-size: inherit;
+  overflow-wrap: anywhere;
+}
+
+.p-cd-simb {
+  width: 17cqw;
+  height: 17cqw;
+  flex: none;
+  display: grid;
+  place-items: center;
+  font-size: 17cqw;
+}
+
+/* Papel timbrado (1240 x 1754) e Envelope (1100 x 550) */
+.peca-papel-a4 {
+  padding: 8.5cqw 9cqw 10cqw;
+  justify-content: space-between;
+  gap: 6cqw;
+}
+
+.p-a4-logo {
+  height: 8.5cqw;
+  max-width: 44cqw;
+  display: flex;
+  align-items: center;
+}
+
+.p-a4-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 3.8cqw;
+  margin-bottom: auto;
+  padding-top: 6cqw;
+}
+
+.p-a4-txt {
+  font-size: 2.8cqw;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.p-a4-site {
+  font-size: 2.5cqw;
+  margin: 0;
+}
+
+.p-faixa-base {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.6cqw;
+}
+
+.peca-envelope {
+  padding: 5.5cqw 6cqw 6.5cqw;
+  justify-content: space-between;
+}
+
+.p-env-logo {
+  height: 7.5cqw;
+  max-width: 38cqw;
+  display: flex;
+  align-items: center;
+}
+
+.p-env-end {
+  align-self: flex-end;
+  width: 46%;
+  font-size: 2.8cqw;
+  line-height: 1.45;
+}
+
+.p-env-end p {
+  margin: 0;
+  font-size: inherit;
+}
+
+/* Site (1440 x 900) e Aplicativo (720 x 900) */
+.peca-site-home {
+  padding: 4cqw 5.5cqw 5.5cqw;
+  gap: 4.5cqw;
+}
+
+.p-site-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3cqw;
+}
+
+.p-site-logo {
+  height: 4.2cqw;
+  max-width: 24cqw;
+  display: flex;
+  align-items: center;
+}
+
+.p-site-links {
+  display: flex;
+  align-items: center;
+  gap: 2.6cqw;
+  font-size: 1.75cqw;
+  font-weight: 500;
+}
+
+.p-pilula-nav {
+  padding: 1cqw 2.2cqw;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.p-site-grid {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 4.5cqw;
+  align-items: center;
+}
+
+.p-site-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2.6cqw;
+  min-width: 0;
+}
+
+.p-site-txt {
+  font-size: 2.1cqw;
+  line-height: 1.45;
+  margin: 0;
+  max-width: 34ch;
+}
+
+.p-cta {
+  display: inline-block;
+  padding: 1.6cqw 3.2cqw;
+  border-radius: 999px;
+  font-family: var(--ft);
+  font-weight: 700;
+  font-size: 2cqw;
+}
+
+.p-site-caixa {
+  height: 100%;
+  min-height: 28cqw;
+  border-radius: 1.4cqw;
+  display: grid;
+  place-items: center;
+  padding: 5cqw;
+  font-size: 22cqw;
+}
+
+.p-site-caixa > svg,
+.p-site-caixa > .peca-mono {
+  width: 20cqw;
+  height: 20cqw;
+}
+
+.peca-app-tela {
+  padding: 12cqw 10cqw;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.p-app-simb {
+  width: 34cqw;
+  height: 34cqw;
+  margin-inline: auto;
+  display: grid;
+  place-items: center;
+  font-size: 34cqw;
+}
+
+.p-app-base {
+  display: flex;
+  flex-direction: column;
+  gap: 6cqw;
+}
+
+.p-app-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 3.8cqw 5cqw;
+  border-radius: 999px;
+  font-family: var(--ft);
+  font-weight: 700;
+  font-size: 4.5cqw;
+}
+
+/* Avatar 1080 x 1080 */
+.peca-avatar-quad {
+  padding: 14cqw;
+  align-items: center;
+  justify-content: center;
+}
+
+.p-avatar-inner {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font-size: 72cqw;
+}
+
+/* Seção Avatar e ícones no guia */
+.icones {
+  justify-content: space-between;
+  gap: var(--s5);
+}
+
+.icones-linha {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s4);
+  flex-wrap: wrap;
+  margin-top: auto;
+}
+
+.icones-linha figure {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.icones-linha span {
+  display: grid;
+  place-items: center;
+  max-width: 100%;
+}
+
+.icones-linha span .peca-mono {
+  font-size: 48%;
+}
+
+.icones-linha figcaption {
+  margin-top: var(--s3);
+}
+
+/* Diálogo nativo de ampliação na versão web */
+dialog.visor-peca {
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  background: var(--papel);
+  color: var(--tinta);
+  width: min(92vw, 960px);
+  max-height: 92dvh;
+  overflow: auto;
+  box-shadow: 0 24px 72px rgba(0, 0, 0, 0.35);
+}
+
+dialog.visor-peca::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+}
+
+.visor-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s3);
+  padding: var(--s3) var(--s4);
+  border-bottom: 1px solid var(--linha);
+}
+
+.visor-meta b {
+  display: block;
+  font-family: var(--ft);
+  font-size: 20px;
+}
+
+.visor-meta span {
+  font-size: 14px;
+  color: var(--tinta2);
+}
+
+.visor-fechar {
+  background: var(--fundo);
+  color: var(--claro);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  flex: none;
+}
+
+.visor-palco {
+  padding: var(--s4);
+  background: var(--suave);
+  display: grid;
+  place-items: center;
+}
+
+.visor-palco .peca {
+  width: min(100%, 720px);
+  max-height: 70dvh;
+}
+
+.visor-palco .peca[data-orient="alta"] {
+  width: min(100%, 420px);
+}
+
+/* Arquivos */
+.arquivos {
+  justify-content: space-between;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  font-weight: 500;
+  font-size: var(--p);
+  padding-bottom: var(--s2);
+}
+
+td {
+  border-top: 2px solid var(--sobre-acento);
+  padding: var(--s3) var(--s3) var(--s3) 0;
+  font: 700 var(--h3)/1.3 var(--ft);
+}
+
+td a {
+  color: inherit;
+  text-underline-offset: 5px;
+}
+
+td a:hover {
+  text-decoration-thickness: 4px;
+}
+
+/* PDF: páginas de 1600 x 900 */
+@page {
+  size: 1600px 900px;
+  margin: 0;
+}
+
+.pdf {
+  --pad: 112px;
+  --padc: 56px;
+  --h1: 168px;
+  --h2: 60px;
+  --h2x: 104px;
+  --h2v: 44px;
+  --h3: 27px;
+  --p: 22px;
+  --lg-h: 96px;
+  --lg-max: 680px;
+  --lg-max-solo: 960px;
+  --aa: 440px;
+  --livre: 520px;
+  --k: 1.5px;
+}
+
+.pdf section {
+  width: 1600px;
+  height: 900px;
+  overflow: clip;
+  break-after: page;
+  break-inside: avoid;
+  padding-bottom: 128px;
+}
+
+.pdf section:last-child {
+  break-after: auto;
+}
+
+.pdf section.logo,
+.pdf section.cores {
+  padding: 0;
+}
+
+.pdf section.capa {
+  padding-bottom: 112px;
+}
+
+.pdf .meio,
+.pdf .mosaico {
+  min-height: 0;
+  height: 900px;
+}
+
+.pdf .meio {
+  padding: 112px 72px 128px;
+}
+
+.pdf .meio p {
+  left: 112px;
+  bottom: 112px;
+}
+
+.pdf .cor {
+  padding: 56px 56px 112px;
+}
+
+.pdf .mosaico.qtd-5 .c2,
+.pdf .mosaico.qtd-5 .c3,
+.pdf .mosaico.qtd-4 .c2,
+.pdf .mosaico.qtd-3 .c2 {
+  padding-bottom: 48px;
+}
+
+.pdf .valores dl div {
+  padding: 20px 0;
+}
+
+.pdf .escalas h2 {
+  font-size: var(--h2);
+  max-width: none;
+}
+
+.pdf .escala button {
+  padding: 18px 10px 24px;
+  font-size: 14px;
+}
+
+.pdf .capa-b {
+  right: -70px;
+  top: -60px;
+  height: 1040px;
+}
+
+.pdf .exemplos {
+  justify-content: space-between;
+}
+
+.pdf .fila {
+  margin-block: auto;
+}
+
+.pdf footer {
+  position: absolute;
+  left: 112px;
+  right: 112px;
+  bottom: 48px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+  z-index: 3;
+}
+
+/* Web */
+.web {
+  scroll-behavior: smooth;
+  --pad: clamp(24px, 6vw, 112px);
+  --padc: clamp(20px, 3vw, 48px);
+  --h1: clamp(56px, 11vw, 180px);
+  --h2: clamp(32px, 4.2vw, 64px);
+  --h2x: clamp(34px, 6vw, 96px);
+  --h2v: clamp(24px, 3vw, 44px);
+  --h3: clamp(19px, 1.7vw, 26px);
+  --p: clamp(16px, 1.2vw, 19px);
+  --lg-h: clamp(44px, 7vw, 84px);
+  --lg-max: clamp(190px, 34vw, 480px);
+  --lg-max-solo: clamp(220px, 62vw, 760px);
+  --aa: clamp(140px, 26vw, 420px);
+  --livre: 480px;
+  --k: clamp(0.62px, 0.085vw, 1.25px);
+}
+
+.web section {
+  scroll-margin-top: 72px;
+  padding-block: clamp(84px, 11vw, 180px);
+  gap: clamp(36px, 5vw, 76px);
+}
+
+.web section.logo,
+.web section.cores {
+  padding: 0;
+  gap: 0;
+}
+
+.web .capa {
+  min-height: calc(100dvh - 72px);
+  padding-block: var(--s5);
+}
+
+.web .capa-logo {
+  display: none;
+}
+
+.web .essencia {
+  min-height: 78dvh;
+}
+
+.web .fila {
+  max-width: none;
+}
+
+.web .hierarquia > div:last-child p:last-child {
+  font-size: max(16px, calc(var(--z) * var(--k)));
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  padding: 0 var(--pad);
+  background: var(--papel);
+  border-bottom: 1px solid var(--linha);
+}
+
+.nav > a:first-child {
+  height: 34px;
+  max-width: 240px;
+  flex: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav > a:first-child svg {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+}
+
+.nav > a.nav-logo-longo {
+  max-width: min(320px, 24vw);
+}
+
+.nav-logo-cheio {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  max-width: 100%;
+}
+
+.nav-logo-simb {
+  display: none;
+  align-items: center;
+  height: 100%;
+}
+
+.nav nav {
+  display: flex;
+  gap: var(--s3);
+  margin-left: auto;
+}
+
+.nav nav a {
+  color: var(--tinta);
+  text-decoration: none;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.nav nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.baixa {
+  background: var(--fundo);
+  color: var(--claro);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex: none;
+}
+
+.baixa:hover {
+  background: var(--foco);
+  color: var(--sobre-foco);
+}
+
+.baixa:active {
+  transform: translateY(1px);
+}
+
+[data-hex] {
+  transition: transform 0.2s;
+}
+
+.web .cor:hover .cod,
+.web .escala button:hover span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+#aviso {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translate(-50%, 20px);
+  opacity: 0;
+  background: var(--tinta);
+  color: var(--papel);
+  padding: 12px 20px;
+  border-radius: 999px;
+  transition: opacity 0.2s, transform 0.2s;
+  pointer-events: none;
+  box-shadow: 0 0 0 1px var(--claro2);
+  z-index: 10;
+}
+
+#aviso.on {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (min-width: 1700px) {
+  .web section:not(.logo, .cores, .capa) {
+    padding-inline: max(var(--pad), calc((100% - 1440px) / 2));
+  }
+}
+
+@media (max-width: 900px) {
+  .nav nav {
+    display: none;
+  }
+
+  .baixa {
+    margin-left: auto;
+  }
+
+  .web section.logo,
+  .web .missao,
+  .web .vers,
+  .web .espaco,
+  .web .falas,
+  .web .letra {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s5);
+  }
+
+  .web .espaco .livre {
+    justify-self: start;
+  }
+
+  .web .grade,
+  .web .contraste .pares {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .web .contraste .par {
+    padding: var(--s3);
+  }
+
+  .web .mosaico,
+  .web .mosaico.qtd-5,
+  .web .mosaico.qtd-4,
+  .web .mosaico.qtd-3,
+  .web .mosaico.qtd-2,
+  .web .mosaico.qtd-multi {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    grid-auto-rows: minmax(180px, auto);
+  }
+
+  .web .mosaico .cor {
+    grid-area: auto;
+  }
+
+  .web .escala > div {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .web .escala button {
+    border-radius: 0;
+  }
+
+  .web .valores dl div {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .web .capa-b {
+    height: 50%;
+    right: 0;
+    top: 2%;
+  }
+
+  .web .hierarquia > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s1);
+  }
+
+  .web .falas p {
+    font-size: clamp(28px, 5vw, 44px);
+  }
+
+  .web .fila {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s4) var(--s2);
+  }
+
+  .web .fila .peca-fig {
+    flex: none !important;
+  }
+
+  .web .icones-linha {
+    gap: var(--s3);
+  }
+
+  .web .icones-linha figure:first-child span {
+    width: min(200px, 52vw) !important;
+    height: min(200px, 52vw) !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    padding-inline: 16px;
+    gap: 12px;
+  }
+
+  .nav > a:first-child {
+    max-width: 170px;
+    height: 28px;
+  }
+
+  .nav > a.nav-logo-longo {
+    max-width: 44px;
+    height: 32px;
+  }
+
+  .nav > a.nav-logo-longo .nav-logo-cheio {
+    display: none;
+  }
+
+  .nav > a.nav-logo-longo .nav-logo-simb {
+    display: flex;
+  }
+
+  .baixa {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  .web .escala > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .web .grade,
+  .web .contraste .pares {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .web th,
+  .web td {
+    font-size: 16px;
+    padding-right: 10px;
+  }
+
+  /* A extensão já aparece no nome do arquivo. */
+  .web th:nth-child(2),
+  .web td:nth-child(2) {
+    display: none;
+  }
+
+  .web td a {
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+</style></head><body><header class="nav"><a href="#capa" aria-label="Início do guia de Brandfy"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Início do guia de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></a><nav aria-label="Seções do guia"><a href="#logo">Logo</a><a href="#cores">Cores</a><a href="#letras">Tipografia</a><a href="#voz">Voz</a><a href="#pecas">Exemplos</a><a href="#arquivos">Arquivos</a></nav><a class="baixa" href="../brand-guide.pdf" download>Baixar PDF</a></header><main><section id="capa" class="escuro capa"><div class="capa-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div><h1>Guia da marca</h1><p class="lede">Logo, cores, letras e jeito de falar, prontos para usar.</p><div class="capa-b"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></section><section id="essencia" class="acento essencia"><p class="promessa">Da estratégia de marca ao ativo utilizável, com uma fonte que pessoas e agentes conseguem seguir.</p></section><section id="missao" class="claro missao"><div><h2>Missão</h2><p>Transformar definições de marca em sistemas claros, editáveis e reproduzíveis por pessoas e agentes.</p></div><div><h2>Visão</h2><p>Ser a camada de branding operacional usada para criar e manter identidades consistentes em produtos digitais e canais de comunicação.</p></div></section><section id="valores" class="suave valores"><h2>Cinco valores</h2><dl><div><dt>Clareza</dt><dd>Uma regra deve orientar uma escolha concreta.</dd></div><div><dt>Consistência</dt><dd>Artefatos distintos compartilham a mesma fonte.</dd></div><div><dt>Autonomia</dt><dd>O sistema permite execução segura sem supervisão contínua.</dd></div><div><dt>Rastreabilidade</dt><dd>Ativos, tokens e guias informam sua origem.</dd></div><div><dt>Acessibilidade</dt><dd>Contraste e legibilidade fazem parte da identidade.</dd></div></dl></section><section id="logo" class="logo"><h2 class="so-leitor">Logo principal</h2><div class="meio" style="background:#FFFFFF;color:#001117"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy em fundo claro"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg><p>Em fundo claro</p></div><div class="meio" style="background:#00161E;color:#F2F8F9"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy em fundo escuro"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg><p>Em fundo escuro</p></div></section><section id="versoes" class="claro versoes"><h2>Escolha a versão pelo fundo</h2><div class="vers"><figure><div style="background:#5EEDE1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ícone de Brandfy com placa"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><figcaption><b>Com placa</b>Avatar, aplicativo e fundo colorido</figcaption></figure><figure><div style="background:#F2F8F9"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ícone de Brandfy para fundo claro"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></svg></div><figcaption><b>Fundo claro</b>Papel e páginas claras</figcaption></figure><figure><div style="background:#00161E"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ícone de Brandfy para fundo escuro"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><figcaption><b>Fundo escuro</b>Vídeo e modo escuro</figcaption></figure></div></section><section id="espaco" class="suave espaco"><div><h2>Deixe o logo respirar</h2><p>Mantenha uma margem livre de 12,5% da largura do ícone, em todos os lados.</p></div><div class="livre"><div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Área de proteção do logo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></section><section id="tamanho" class="claro tamanho"><h2>O menor tamanho que ainda se lê</h2><div class="mins"><div><span style="width:24px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ícone de Brandfy no tamanho mínimo"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></span><p><b>24 px</b>Menor tamanho do ícone</p></div><div><span style="width:120px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy no tamanho mínimo"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></span><p><b>120 px</b>Menor largura do logo com o nome</p></div></div></section><section id="erros" class="suave erros"><h2>O que não fazer com o logo</h2><div class="grade"><figure><div><i style="transform:rotate(-14deg)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Exemplo incorreto: logo girado"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></i></div><figcaption>Girar</figcaption></figure><figure><div><i style="transform:scale(1.15,0.55)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Exemplo incorreto: logo distorcido"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></i></div><figcaption>Esticar ou achatar</figcaption></figure><figure><div><i class="sombra"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Exemplo incorreto: logo com sombra"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></i></div><figcaption>Aplicar sombra</figcaption></figure><figure><div><i><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Exemplo incorreto: logo com cores trocadas"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#1D4ED8" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#047857" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#1D4ED8" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#1D4ED8"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#1D4ED8"/></g></g><path fill="#047857" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></i></div><figcaption>Trocar as cores</figcaption></figure><figure class="erro-fundo"><div><i><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Exemplo incorreto: versão clara em fundo escuro"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></i></div><figcaption>Usar a versão errada para o fundo</figcaption></figure><figure><div><i class="contorno"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Exemplo incorreto: logo com contorno"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></i></div><figcaption>Criar contorno</figcaption></figure></div></section><section id="cores" class="cores"><h2 class="so-leitor">Cores principais</h2><div class="mosaico qtd-5"><button type="button" class="cor c1" style="background:#00161E;color:#F2F8F9" data-hex="#00161E"><b>Petróleo</b><span class="uso">Fundo institucional e texto</span><span class="cod">#00161E<br>RGB 0, 22, 30</span></button><button type="button" class="cor c2" style="background:#FC5C7A;color:#001117" data-hex="#FC5C7A"><b>Coral goiaba</b><span class="uso">Criação e destaque</span><span class="cod">#FC5C7A<br>RGB 252, 92, 122</span></button><button type="button" class="cor c3" style="background:#2AD5BE;color:#001117" data-hex="#2AD5BE"><b>Turquesa</b><span class="uso">Parentesco com a Promovaweb</span><span class="cod">#2AD5BE<br>RGB 42, 213, 190</span></button><button type="button" class="cor c4" style="background:#F2F8F9;color:#001117" data-hex="#F2F8F9"><b>Névoa</b><span class="uso">Superfície clara</span><span class="cod">#F2F8F9<br>RGB 242, 248, 249</span></button><button type="button" class="cor c5" style="background:#9F1E41;color:#F2F8F9" data-hex="#9F1E41"><b>Coral profundo</b><span class="uso">Texto de destaque em fundo claro</span><span class="cod">#9F1E41<br>RGB 159, 30, 65</span></button></div></section><section id="escalas" class="claro escalas"><h2>Tons para telas e documentos</h2><div class="esc"><div class="escala"><h3>Turquesa e petróleo</h3><div style="--cols:11"><button type="button" data-hex="#ECFDFB" style="background:#ECFDFB;color:#001117"><b>50</b><span>#ECFDFB</span></button><button type="button" data-hex="#CCFBF6" style="background:#CCFBF6;color:#001117"><b>100</b><span>#CCFBF6</span></button><button type="button" data-hex="#99F5ED" style="background:#99F5ED;color:#001117"><b>200</b><span>#99F5ED</span></button><button type="button" data-hex="#5EEDE1" style="background:#5EEDE1;color:#001117"><b>300</b><span>#5EEDE1</span></button><button type="button" data-hex="#37E1D0" style="background:#37E1D0;color:#001117"><b>400</b><span>#37E1D0</span></button><button type="button" data-hex="#2AD5BE" style="background:#2AD5BE;color:#001117"><b>500</b><span>#2AD5BE</span></button><button type="button" data-hex="#23AFA2" style="background:#23AFA2;color:#001117"><b>600</b><span>#23AFA2</span></button><button type="button" data-hex="#1C8986" style="background:#1C8986;color:#001117"><b>700</b><span>#1C8986</span></button><button type="button" data-hex="#15626A" style="background:#15626A;color:#F2F8F9"><b>800</b><span>#15626A</span></button><button type="button" data-hex="#021C26" style="background:#021C26;color:#F2F8F9"><b>900</b><span>#021C26</span></button><button type="button" data-hex="#00161E" style="background:#00161E;color:#F2F8F9"><b>950</b><span>#00161E</span></button></div></div><div class="escala"><h3>Coral</h3><div style="--cols:11"><button type="button" data-hex="#FFF1F4" style="background:#FFF1F4;color:#001117"><b>50</b><span>#FFF1F4</span></button><button type="button" data-hex="#FFE4E9" style="background:#FFE4E9;color:#001117"><b>100</b><span>#FFE4E9</span></button><button type="button" data-hex="#FECDD6" style="background:#FECDD6;color:#001117"><b>200</b><span>#FECDD6</span></button><button type="button" data-hex="#FDA4B7" style="background:#FDA4B7;color:#001117"><b>300</b><span>#FDA4B7</span></button><button type="button" data-hex="#FB718D" style="background:#FB718D;color:#001117"><b>400</b><span>#FB718D</span></button><button type="button" data-hex="#FC5C7A" style="background:#FC5C7A;color:#001117"><b>500</b><span>#FC5C7A</span></button><button type="button" data-hex="#E63E61" style="background:#E63E61;color:#001117"><b>600</b><span>#E63E61</span></button><button type="button" data-hex="#BE2349" style="background:#BE2349;color:#F2F8F9"><b>700</b><span>#BE2349</span></button><button type="button" data-hex="#9F1E41" style="background:#9F1E41;color:#F2F8F9"><b>800</b><span>#9F1E41</span></button><button type="button" data-hex="#881B3B" style="background:#881B3B;color:#F2F8F9"><b>900</b><span>#881B3B</span></button><button type="button" data-hex="#4C071C" style="background:#4C071C;color:#F2F8F9"><b>950</b><span>#4C071C</span></button></div></div><div class="escala"><h3>Neutros</h3><div style="--cols:11"><button type="button" data-hex="#F2F8F9" style="background:#F2F8F9;color:#001117"><b>50</b><span>#F2F8F9</span></button><button type="button" data-hex="#E4EBEE" style="background:#E4EBEE;color:#001117"><b>100</b><span>#E4EBEE</span></button><button type="button" data-hex="#C9D6DC" style="background:#C9D6DC;color:#001117"><b>200</b><span>#C9D6DC</span></button><button type="button" data-hex="#B2C6CE" style="background:#B2C6CE;color:#001117"><b>300</b><span>#B2C6CE</span></button><button type="button" data-hex="#869EA8" style="background:#869EA8;color:#001117"><b>400</b><span>#869EA8</span></button><button type="button" data-hex="#5F7D8C" style="background:#5F7D8C;color:#001117"><b>500</b><span>#5F7D8C</span></button><button type="button" data-hex="#2D4C58" style="background:#2D4C58;color:#F2F8F9"><b>600</b><span>#2D4C58</span></button><button type="button" data-hex="#0C2E3A" style="background:#0C2E3A;color:#F2F8F9"><b>700</b><span>#0C2E3A</span></button><button type="button" data-hex="#03212A" style="background:#03212A;color:#F2F8F9"><b>800</b><span>#03212A</span></button><button type="button" data-hex="#001117" style="background:#001117;color:#F2F8F9"><b>900</b><span>#001117</span></button><button type="button" data-hex="#000A0E" style="background:#000A0E;color:#F2F8F9"><b>950</b><span>#000A0E</span></button></div></div></div></section><section id="contraste" class="suave contraste"><h2>Combinações que dão leitura</h2><div class="pares"><div class="par" style="background:#FFFFFF;color:#001117"><b>Texto principal</b><span>19,2 para 1</span></div><div class="par" style="background:#FFFFFF;color:#9F1E41"><b>Destaque no claro</b><span>7,7 para 1</span></div><div class="par" style="background:#5EEDE1;color:#001117"><b>Texto sobre cor secundária</b><span>13,4 para 1</span></div><div class="par" style="background:#00161E;color:#F2F8F9"><b>Texto no escuro</b><span>17,3 para 1</span></div><div class="par" style="background:#00161E;color:#FDA4B7"><b>Destaque no escuro</b><span>9,9 para 1</span></div><div class="par" style="background:#FC5C7A;color:#001117"><b>Texto sobre cor de destaque</b><span>6,4 para 1</span></div></div></section><section id="letras" class="secundaria f-tit letra"><div><span class="ex">Aa</span></div><div><h2>Manrope</h2><p>Títulos, chamadas e nome do logo.</p><p class="pesos"><span style="font-weight:500">Média</span><span style="font-weight:700">Negrito</span><span style="font-weight:800">Extranegrito</span></p><p class="abc">ABCDEFGHIJKLM nopqrstuvwxyz ãçéõü 0123456789 R$&nbsp;1.250,90</p></div></section><section id="letras-texto" class="claro f-txt letra"><div><span class="ex">Aa</span></div><div><h2>Inter</h2><p>Texto corrido, interface e dados.</p><p class="pesos"><span style="font-weight:400">Normal</span><span style="font-weight:500">Média</span><span style="font-weight:700">Negrito</span></p><p class="abc">ABCDEFGHIJKLM nopqrstuvwxyz ãçéõü 0123456789 R$&nbsp;1.250,90</p></div></section><section id="hierarquia" class="suave hierarquia"><h2 class="so-leitor">Hierarquia dos textos</h2><div><p><b>Abertura</b>56 px</p><p class="tit" style="--z:56">Marca pronta para agentes</p></div><div><p><b>Título</b>40 px</p><p class="tit" style="--z:40">Escolha a versão pelo fundo</p></div><div><p><b>Subtítulo</b>24 px</p><p class="tit" style="--z:24">Cores para telas e documentos</p></div><div><p><b>Texto</b>16 px</p><p class="" style="--z:16">Aplique a variante escura e confira o contraste antes de publicar.</p></div></section><section id="voz" class="escuro voz"><h2 class="so-leitor">Voz</h2><div class="falas"><div><h3>Evite</h3><p>Deixe tudo incrível.</p><p>Use essa cor porque fica bonita.</p></div><div><h3>Prefira</h3><p>Aplique a variante escura e confira o contraste.</p><p>Use coral para criação e destaque.</p></div></div></section><section id="tons" class="claro valores"><h2>O tom muda com a situação</h2><dl><div><dt>Manual</dt><dd>Preciso, didático e normativo</dd></div><div><dt>Interface</dt><dd>Curto, direto e acionável</dd></div><div><dt>Conteúdo</dt><dd>Seguro, curioso e visual</dd></div><div><dt>Erro</dt><dd>Específico sobre causa, impacto e correção</dd></div></dl></section><section id="pecas" class="suave exemplos"><h2>Posts para o feed</h2><div class="fila" style="--mw:1568px"><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="post-simbolo-destaque" data-peca-titulo="Símbolo em destaque" data-peca-canal="Posts" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Símbolo em destaque (Posts)"><div class="peca" style="--w:1080;--h:1350;background:#FC5C7A;color:#001117" data-piece-bg="#FC5C7A" data-piece-fg="#001117"><div class="peca-in peca-post-destaque"><div class="p-topo"><p class="p-tit" style="font-size:9.60cqw">Marca consistente, com agentes</p></div><div class="p-simb-g"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></button><figcaption>Símbolo em destaque</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="post-frase-grande" data-peca-titulo="Frase grande" data-peca-canal="Posts" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Frase grande (Posts)"><div class="peca" style="--w:1080;--h:1350;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-post-frase"><div class="p-topo"><p class="p-tit" style="font-size:13.90cqw">Sua marca também precisa de sistema.</p></div><div class="p-rodape-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div></div></button><figcaption>Frase grande</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="post-faixas-de-cor" data-peca-titulo="Faixas de cor" data-peca-canal="Posts" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Faixas de cor (Posts)"><div class="peca peca-borda" style="--w:1080;--h:1350;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-post-faixas"><div class="p-topo"><p class="p-tit" style="font-size:8.83cqw">Aplique a variante escura e confira o contraste.</p></div><div class="p-faixas" aria-hidden="true"><span style="background:#00161E"></span><span style="background:#FC5C7A"></span><span style="background:#5EEDE1"></span></div><div class="p-rodape-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div></div></button><figcaption>Faixas de cor</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="post-letra-como-imagem" data-peca-titulo="Letra como imagem" data-peca-canal="Posts" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Letra como imagem (Posts)"><div class="peca" style="--w:1080;--h:1350;background:#5EEDE1;color:#001117" data-piece-bg="#5EEDE1" data-piece-fg="#001117"><div class="peca-in peca-post-letra"><div class="p-aa" aria-hidden="true">Aa</div><div class="p-base-letra"><p class="p-tit" style="font-size:8.50cqw">Uma fonte para cada função</p><div class="p-simb-p"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></div></button><figcaption>Letra como imagem</figcaption></figure></div></section><section id="carrossel" class="claro exemplos"><h2>Carrossel, da capa ao fechamento</h2><div class="fila" style="--mw:1688px"><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="carrossel-01-capa" data-peca-titulo="Capa" data-peca-canal="Carrossel" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Capa (Carrossel)"><div class="peca" style="--w:1080;--h:1350;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-post-frase"><div class="p-topo"><p class="p-tit" style="font-size:12.20cqw">Como usar o logo sem errar</p></div><div class="p-rodape-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div></div></button><figcaption>Capa</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="carrossel-02-fundo-claro" data-peca-titulo="Página 2" data-peca-canal="Carrossel" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Página 2 (Carrossel)"><div class="peca peca-borda" style="--w:1080;--h:1350;background:#F2F8F9;color:#001117" data-piece-bg="#F2F8F9" data-piece-fg="#001117"><div class="peca-in peca-car-mid"><div class="p-car-centro"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></svg></div><p class="p-tit" style="font-size:8.50cqw">Fundo claro, logo escuro</p></div></div></button><figcaption>Página 2</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="carrossel-03-fundo-escuro" data-peca-titulo="Página 3" data-peca-canal="Carrossel" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Página 3 (Carrossel)"><div class="peca" style="--w:1080;--h:1350;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-car-mid"><div class="p-car-centro"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><p class="p-tit" style="font-size:8.50cqw">Fundo escuro, logo claro</p></div></div></button><figcaption>Página 3</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="carrossel-04-fundo-colorido" data-peca-titulo="Página 4" data-peca-canal="Carrossel" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Página 4 (Carrossel)"><div class="peca" style="--w:1080;--h:1350;background:#5EEDE1;color:#001117" data-piece-bg="#5EEDE1" data-piece-fg="#001117"><div class="peca-in peca-car-mid"><div class="p-car-centro"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><p class="p-tit" style="font-size:8.50cqw">Fundo colorido, logo com placa</p></div></div></button><figcaption>Página 4</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="carrossel-05-fechamento" data-peca-titulo="Fechamento" data-peca-canal="Carrossel" data-peca-dim="1080 × 1350 px" aria-label="Ampliar Fechamento (Carrossel)"><div class="peca" style="--w:1080;--h:1350;background:#FC5C7A;color:#001117" data-piece-bg="#FC5C7A" data-piece-fg="#001117"><div class="peca-in peca-post-destaque"><div class="p-topo"><p class="p-tit" style="font-size:12.20cqw">Salve para o próximo post</p></div><div class="p-simb-p"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></button><figcaption>Fechamento</figcaption></figure></div></section><section id="stories" class="escuro exemplos"><h2>Stories</h2><div class="fila" style="--mw:1199px"><figure class="peca-fig alta" style="flex:0.5625 1 0"><button type="button" class="peca-gatilho" data-peca-id="story-anuncio" data-peca-titulo="Anúncio" data-peca-canal="Stories" data-peca-dim="1080 × 1920 px" aria-label="Ampliar Anúncio (Stories)"><div class="peca" style="--w:1080;--h:1920;background:#FC5C7A;color:#001117" data-piece-bg="#FC5C7A" data-piece-fg="#001117"><div class="peca-in peca-story-anuncio"><p class="p-tit" style="font-size:11.22cqw">Marca consistente, com agentes</p><div class="p-simb-story"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></button><figcaption>Anúncio</figcaption></figure><figure class="peca-fig alta" style="flex:0.5625 1 0"><button type="button" class="peca-gatilho" data-peca-id="story-lista" data-peca-titulo="Lista" data-peca-canal="Stories" data-peca-dim="1080 × 1920 px" aria-label="Ampliar Lista (Stories)"><div class="peca" style="--w:1080;--h:1920;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-story-lista"><div class="p-story-bloco"><p class="p-tit" style="font-size:12.20cqw">Antes de publicar</p><ul class="p-lista" style="color:#2D4C58"><li>Confira o contraste</li><li>Confira a versão do logo</li><li>Confira a margem livre</li></ul></div><div class="p-rodape-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div></div></button><figcaption>Lista</figcaption></figure><figure class="peca-fig alta" style="flex:0.5625 1 0"><button type="button" class="peca-gatilho" data-peca-id="story-pergunta" data-peca-titulo="Pergunta" data-peca-canal="Stories" data-peca-dim="1080 × 1920 px" aria-label="Ampliar Pergunta (Stories)"><div class="peca" style="--w:1080;--h:1920;background:#5EEDE1;color:#001117" data-piece-bg="#5EEDE1" data-piece-fg="#001117"><div class="peca-in peca-story-pergunta"><p class="p-tit" style="font-size:12.20cqw">Qual logo vai aqui?</p><div class="p-opcoes"><span class="p-opcao" style="background:#FFFFFF;color:#001117">O claro</span><span class="p-opcao" style="background:#00161E;color:#F2F8F9">O escuro</span></div></div></div></button><figcaption>Pergunta</figcaption></figure><figure class="peca-fig alta" style="flex:0.5625 1 0"><button type="button" class="peca-gatilho" data-peca-id="story-aviso" data-peca-titulo="Aviso" data-peca-canal="Stories" data-peca-dim="1080 × 1920 px" aria-label="Ampliar Aviso (Stories)"><div class="peca" style="--w:1080;--h:1920;background:#15626A;color:#F2F8F9" data-piece-bg="#15626A" data-piece-fg="#F2F8F9"><div class="peca-in peca-story-aviso"><div class="p-simb-aviso"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><p class="p-tit" style="font-size:12.20cqw">Escolha a versão pelo fundo</p></div></div></button><figcaption>Aviso</figcaption></figure></div></section><section id="videos" class="claro exemplos"><h2>Capas de vídeo</h2><div class="fila" style="--mw:1525px"><figure class="peca-fig larga" style="flex:1.7778 1 0"><button type="button" class="peca-gatilho" data-peca-id="capa-video-simbolo" data-peca-titulo="Tema com símbolo" data-peca-canal="Capas de vídeo" data-peca-dim="1280 × 720 px" aria-label="Ampliar Tema com símbolo (Capas de vídeo)"><div class="peca" style="--w:1280;--h:720;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-video-simbolo"><div class="p-vid-esq"><p class="p-tit" style="font-size:7.56cqw">Marca consistente, com agentes</p><div class="p-rodape-logo-vid" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div><div class="p-vid-dir"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></button><figcaption>Tema com símbolo</figcaption></figure><figure class="peca-fig larga" style="flex:1.7778 1 0"><button type="button" class="peca-gatilho" data-peca-id="capa-video-titulo" data-peca-titulo="Título curto e grande" data-peca-canal="Capas de vídeo" data-peca-dim="1280 × 720 px" aria-label="Ampliar Título curto e grande (Capas de vídeo)"><div class="peca" style="--w:1280;--h:720;background:#FC5C7A;color:#001117" data-piece-bg="#FC5C7A" data-piece-fg="#001117"><div class="peca-in peca-video-titulo"><p class="p-tit" style="font-size:11.25cqw">Escolha a versão pelo fundo</p><div class="p-simb-canto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></button><figcaption>Título curto e grande</figcaption></figure></div></section><section id="apresentacao" class="suave exemplos"><h2>Slides de apresentação</h2><div class="fila" style="--mw:1424px"><figure class="peca-fig larga" style="flex:1.7778 1 0"><button type="button" class="peca-gatilho" data-peca-id="slide-abertura" data-peca-titulo="Abertura" data-peca-canal="Apresentação" data-peca-dim="1600 × 900 px" aria-label="Ampliar Abertura (Apresentação)"><div class="peca" style="--w:1600;--h:900;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-slide-abertura"><p class="p-tit" style="font-size:8.65cqw">Marca consistente, com agentes</p><div class="p-rodape-logo-vid" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div></div></button><figcaption>Abertura</figcaption></figure><figure class="peca-fig larga" style="flex:1.7778 1 0"><button type="button" class="peca-gatilho" data-peca-id="slide-conteudo" data-peca-titulo="Conteúdo" data-peca-canal="Apresentação" data-peca-dim="1600 × 900 px" aria-label="Ampliar Conteúdo (Apresentação)"><div class="peca peca-borda" style="--w:1600;--h:900;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-slide-conteudo"><p class="p-tit" style="font-size:5.80cqw">Três cores, três funções</p><div class="p-blocos-cor"><div><span class="p-bloco-swatch" style="background:#00161E"></span><span class="p-bloco-leg">Petróleo</span></div><div><span class="p-bloco-swatch" style="background:#FC5C7A"></span><span class="p-bloco-leg">Coral goiaba</span></div><div><span class="p-bloco-swatch" style="background:#5EEDE1"></span><span class="p-bloco-leg">Turquesa</span></div></div></div></div></button><figcaption>Conteúdo</figcaption></figure><figure class="peca-fig larga" style="flex:1.7778 1 0"><button type="button" class="peca-gatilho" data-peca-id="slide-virada" data-peca-titulo="Virada de tema" data-peca-canal="Apresentação" data-peca-dim="1600 × 900 px" aria-label="Ampliar Virada de tema (Apresentação)"><div class="peca" style="--w:1600;--h:900;background:#5EEDE1;color:#001117" data-piece-bg="#5EEDE1" data-piece-fg="#001117"><div class="peca-in peca-video-titulo"><p class="p-tit" style="font-size:7.90cqw">Uma regra deve orientar uma escolha concreta.</p><div class="p-simb-canto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></button><figcaption>Virada de tema</figcaption></figure></div></section><section id="email" class="claro exemplos"><h2>Topo e assinatura de email</h2><div class="fila" style="--mw:1394px"><figure class="peca-fig larga" style="flex:2.3077 1 0"><button type="button" class="peca-gatilho" data-peca-id="email-topo" data-peca-titulo="Topo da mensagem" data-peca-canal="Email" data-peca-dim="1200 × 520 px" aria-label="Ampliar Topo da mensagem (Email)"><div class="peca peca-borda" style="--w:1200;--h:520;background:#CCFBF6;color:#001117" data-piece-bg="#CCFBF6" data-piece-fg="#001117"><div class="peca-in peca-email-topo"><div class="p-em-esq"><div class="p-em-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div><p class="p-tit" style="font-size:6.13cqw">Marca consistente, com agentes</p></div><div class="p-em-dir"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></svg></div></div></div></button><figcaption>Topo da mensagem</figcaption></figure><figure class="peca-fig larga" style="flex:2.3077 1 0"><button type="button" class="peca-gatilho" data-peca-id="email-assinatura" data-peca-titulo="Assinatura" data-peca-canal="Email" data-peca-dim="1200 × 520 px" aria-label="Ampliar Assinatura (Email)"><div class="peca peca-borda" style="--w:1200;--h:520;background:#F2F8F9;color:#001117" data-piece-bg="#F2F8F9" data-piece-fg="#001117"><div class="peca-in peca-email-assina"><div class="p-em-simb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><div class="p-em-dados"><p class="p-tit" style="font-size:5.2cqw">Seu nome</p><p class="p-sub" style="color:#2D4C58">Seu cargo</p><p class="p-sub" style="color:#2D4C58">seuemail@suaempresa.com</p></div></div></div></button><figcaption>Assinatura</figcaption></figure></div></section><section id="papelaria" class="suave exemplos"><h2>Cartão de visita</h2><div class="fila" style="--mw:1537px"><figure class="peca-fig larga" style="flex:1.7500 1 0"><button type="button" class="peca-gatilho" data-peca-id="cartao-frente" data-peca-titulo="Frente" data-peca-canal="Cartão de visita" data-peca-dim="1050 × 600 px" aria-label="Ampliar Frente (Cartão de visita)"><div class="peca" style="--w:1050;--h:600;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-cartao-frente"><div class="p-cd-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></g><path fill="#F2F8F9" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div></div></div></button><figcaption>Frente</figcaption></figure><figure class="peca-fig larga" style="flex:1.7500 1 0"><button type="button" class="peca-gatilho" data-peca-id="cartao-verso" data-peca-titulo="Verso" data-peca-canal="Cartão de visita" data-peca-dim="1050 × 600 px" aria-label="Ampliar Verso (Cartão de visita)"><div class="peca peca-borda" style="--w:1050;--h:600;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-cartao-verso"><div class="p-cd-topo"><p class="p-tit" style="font-size:6.2cqw">Seu nome</p><p class="p-sub" style="color:#2D4C58">Seu cargo</p></div><div class="p-cd-base"><div class="p-cd-contatos"><p>seuemail@suaempresa.com</p><p>suaempresa.com</p></div><div class="p-cd-simb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></svg></div></div></div></div></button><figcaption>Verso</figcaption></figure></div></section><section id="papel" class="secundaria exemplos"><h2>Papel timbrado e envelope</h2><div class="fila" style="--mw:1304px"><figure class="peca-fig alta" style="flex:0.7070 1 0"><button type="button" class="peca-gatilho" data-peca-id="papel-timbrado" data-peca-titulo="Papel timbrado" data-peca-canal="Papelaria" data-peca-dim="1240 × 1754 px" aria-label="Ampliar Papel timbrado (Papelaria)"><div class="peca" style="--w:1240;--h:1754;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-papel-a4"><div class="p-a4-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div><div class="p-a4-corpo"><p class="p-tit" style="font-size:4.8cqw">Assunto da carta</p><p class="p-a4-txt" style="color:#2D4C58">Escreva aqui a primeira frase da mensagem. O texto usa Inter, com margem larga dos dois lados e leitura confortável no papel.</p><p class="p-a4-txt" style="color:#2D4C58">Um parágrafo por assunto. Feche com o próximo passo e a data combinada.</p></div><p class="p-a4-site" style="color:#2D4C58">suaempresa.com</p><span class="p-faixa-base" style="background:#FC5C7A" aria-hidden="true"></span></div></div></button><figcaption>Papel timbrado</figcaption></figure><figure class="peca-fig larga" style="flex:2.0000 1 0"><button type="button" class="peca-gatilho" data-peca-id="envelope" data-peca-titulo="Envelope" data-peca-canal="Papelaria" data-peca-dim="1100 × 550 px" aria-label="Ampliar Envelope (Papelaria)"><div class="peca" style="--w:1100;--h:550;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-envelope"><div class="p-env-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div><div class="p-env-end"><p>Nome de quem recebe</p><p>Rua, número e bairro</p><p>Cidade, estado e CEP</p></div><span class="p-faixa-base" style="background:#FC5C7A" aria-hidden="true"></span></div></div></button><figcaption>Envelope</figcaption></figure></div></section><section id="site" class="suave exemplos"><h2>Página inicial e aplicativo</h2><div class="fila" style="--mw:1016px"><figure class="peca-fig larga" style="flex:1.6000 1 0"><button type="button" class="peca-gatilho" data-peca-id="site-pagina-inicial" data-peca-titulo="Site" data-peca-canal="Site e aplicativo" data-peca-dim="1440 × 900 px" aria-label="Ampliar Site (Site e aplicativo)"><div class="peca peca-borda" style="--w:1440;--h:900;background:#FFFFFF;color:#001117" data-piece-bg="#FFFFFF" data-piece-fg="#001117"><div class="peca-in peca-site-home"><div class="p-site-nav"><div class="p-site-logo" data-logo-mode="normal"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1038 320" width="1038" height="320" role="img" aria-label="Logo de Brandfy"><g transform="translate(16.00 16.00) scale(4.5000)"><g><path fill="#103742" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#087B72" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#087B72"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#087B72"/></g></g><path fill="#00161E" transform="translate(354.68 223.36) scale(0.8800)" d="M77.40 0L14 0L14-144L71.40-144Q86.30-144 95.75-138Q105.20-132 109.70-122.80Q114.20-113.60 114.20-104Q114.20-92 108.65-83.85Q103.10-75.70 93.50-72.90L93.40-77.90Q107-75 113.90-65.25Q120.80-55.50 120.80-43.20Q120.80-30.40 116-20.65Q111.20-10.90 101.50-5.45Q91.80 0 77.40 0M40-63.20L40-24.20L74.50-24.20Q80.40-24.20 85-26.65Q89.60-29.10 92.25-33.55Q94.90-38 94.90-44.10Q94.90-49.50 92.60-53.80Q90.30-58.10 85.80-60.65Q81.30-63.20 74.80-63.20L40-63.20M40-120L40-87.20L71-87.20Q75.90-87.20 79.75-88.95Q83.60-90.70 85.85-94.35Q88.10-98 88.10-103.50Q88.10-110.60 83.65-115.30Q79.20-120 71-120L40-120M166.60 0L140.80 0L140.80-108L163.50-108L163.50-81.70L160.90-85.10Q162.90-90.60 166.35-95.10Q169.80-99.60 174.70-102.60Q178.60-105.10 183.30-106.55Q188-108 193-108.35Q198-108.70 202.90-108L202.90-84.10Q198.20-85.50 192.15-85Q186.10-84.50 181.10-81.90Q176.30-79.40 173.05-75.50Q169.80-71.60 168.20-66.45Q166.60-61.30 166.60-55L166.60 0M247 3Q235.30 3 227.25-1.45Q219.20-5.90 215.05-13.35Q210.90-20.80 210.90-29.70Q210.90-37.40 213.35-43.60Q215.80-49.80 221.10-54.45Q226.40-59.10 235-62.20Q241.30-64.30 249.80-66Q258.30-67.70 268.65-69.20Q279-70.70 291-72.50L281.70-67.40Q281.80-77.80 276.95-82.70Q272.10-87.60 260.60-87.60Q254-87.60 247.35-84.40Q240.70-81.20 238.10-73.40L214.70-80.80Q218.80-94.30 230.10-102.65Q241.40-111 260.70-111Q275-111 286-106.45Q297-101.90 302.60-91.20Q305.60-85.30 306.20-79.35Q306.80-73.40 306.80-66.10L306.80 0L284.40 0L284.40-22.80L287.80-18.60Q280.20-7.30 270.75-2.15Q261.30 3 247 3M252.30-17.30Q260.20-17.30 265.65-20.10Q271.10-22.90 274.35-26.65Q277.60-30.40 278.70-33.50Q280.70-38 281.05-43.90Q281.40-49.80 281.40-53.60L289.10-51.50Q277.50-49.60 269.85-48.30Q262.20-47 257.15-45.85Q252.10-44.70 248.20-43.40Q244.10-41.80 241.40-39.90Q238.70-38 237.35-35.55Q236-33.10 236-30.10Q236-26.20 237.90-23.35Q239.80-20.50 243.45-18.90Q247.10-17.30 252.30-17.30M433 0L407 0L407-51.50Q407-55.90 406.40-61.85Q405.80-67.80 403.50-73.60Q401.20-79.40 396.30-83.20Q391.40-87 382.70-87Q378.70-87 374.45-85.70Q370.20-84.40 366.65-81Q363.10-77.60 360.85-71.35Q358.60-65.10 358.60-55.20L343.70-61.90Q343.70-75.20 348.95-86.40Q354.20-97.60 364.65-104.35Q375.10-111.10 390.60-111.10Q402.90-111.10 410.85-107Q418.80-102.90 423.30-96.45Q427.80-90 429.85-82.95Q431.90-75.90 432.45-69.80Q433-63.70 433-60.50L433 0M358.60 0L332.60 0L332.60-108L355.50-108L355.50-73.40L358.60-73.40L358.60 0M502.60 3Q487.60 3 476.50-4.50Q465.40-12 459.20-24.90Q453-37.80 453-54Q453-70.50 459.25-83.35Q465.50-96.20 476.90-103.60Q488.30-111 503.70-111Q519.10-111 529.60-103.50Q540.10-96 545.50-83.10Q550.90-70.20 550.90-54Q550.90-37.80 545.45-24.90Q540-12 529.25-4.50Q518.50 3 502.60 3M506.60-19.90Q516-19.90 521.70-24.20Q527.40-28.50 529.95-36.20Q532.50-43.90 532.50-54Q532.50-64.20 529.95-71.90Q527.40-79.60 521.90-83.85Q516.40-88.10 507.50-88.10Q498.10-88.10 492.05-83.50Q486-78.90 483.10-71.15Q480.20-63.40 480.20-54Q480.20-44.50 483-36.75Q485.80-29 491.65-24.45Q497.50-19.90 506.60-19.90M555.20 0L532.50 0L532.50-74.90L529.40-74.90L529.40-144L555.20-144L555.20 0M618.10 0L592.40 0L592.40-108.70Q592.40-112.80 592.65-117.85Q592.90-122.90 594.35-128Q595.80-133.10 599.60-137.30Q604.30-142.60 609.95-144.60Q615.60-146.60 620.90-146.80Q626.20-147 630.20-147L643.60-147L643.60-126.20L631.20-126.20Q624.50-126.20 621.30-122.85Q618.10-119.50 618.10-114.50L618.10 0M643.60-88.10L575.20-88.10L575.20-108L643.60-108L643.60-88.10M697.50 48L673.60 48L694.40-9.10L694.80 7.70L647.80-108L674.40-108L706.90-24.30L700.50-24.30L732.40-108L758.10-108"/></svg></div><div class="p-site-links"><span>Guia</span><span>Sobre</span><span class="p-pilula-nav" style="background:#00161E;color:#F2F8F9">Entrar</span></div></div><div class="p-site-grid"><div class="p-site-col"><p class="p-tit" style="font-size:6.38cqw">Marca consistente, com agentes</p><p class="p-site-txt" style="color:#2D4C58">Sua marca também precisa de sistema.</p><span class="p-cta" style="background:#FC5C7A;color:#001117">Criar marca</span></div><div class="p-site-caixa" style="background:#5EEDE1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div></div></div></div></button><figcaption>Site</figcaption></figure><figure class="peca-fig alta" style="flex:0.8000 1 0"><button type="button" class="peca-gatilho" data-peca-id="aplicativo-entrada" data-peca-titulo="Aplicativo" data-peca-canal="Site e aplicativo" data-peca-dim="720 × 900 px" aria-label="Ampliar Aplicativo (Site e aplicativo)"><div class="peca" style="--w:720;--h:900;background:#00161E;color:#F2F8F9" data-piece-bg="#00161E" data-piece-fg="#F2F8F9"><div class="peca-in peca-app-tela"><div class="p-app-simb"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></div><div class="p-app-base"><p class="p-tit" style="font-size:10.20cqw">Entre na sua conta</p><span class="p-app-btn" style="background:#FC5C7A;color:#001117">Continuar</span></div></div></div></button><figcaption>Aplicativo</figcaption></figure></div></section><section id="icones" class="secundaria icones"><h2>Do avatar ao favicon</h2><div class="icones-linha"><figure><span style="width:260px;height:260px;border-radius:50%;background:#00161E;padding:36px;font-size:146px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></span><figcaption><b>Perfil</b>260 px</figcaption></figure><figure><span style="width:180px;height:180px;font-size:133px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></span><figcaption><b>Aplicativo</b>180 px</figcaption></figure><figure><span style="width:96px;height:96px;font-size:71px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></span><figcaption><b>Atalho</b>96 px</figcaption></figure><figure><span style="width:48px;height:48px;font-size:36px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></span><figcaption><b>Barra</b>48 px</figcaption></figure><figure><span style="width:32px;height:32px;font-size:24px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Símbolo de Brandfy"><rect width="64" height="64" rx="12" fill="#00161E"/><g><path fill="#C6F4ED" fill-rule="evenodd" d="M11 7h19c10.8 0 17 4.6 17 12.3 0 7.6-6.1 13.7-17 13.7H17.5V55H11zM17.5 12v16.2h12.2c7.1 0 11-3.3 11-8.4 0-5-3.9-7.8-11-7.8z"/><path fill="#FC5C7A" d="M17.5 28.2H31c13.9 0 21 5 21 14.3S44.2 57 31 57H11v-5h20c9.3 0 14.2-3.5 14.2-9.5S40.3 33 31 33H17.5z"/><path fill="none" stroke="#2AD5BE" stroke-width="1.5" d="M52 42.5V27"/><circle cx="52" cy="27" r="1.6" fill="#2AD5BE"/><rect x="50.1" y="40.6" width="3.8" height="3.8" rx=".5" fill="#2AD5BE"/></g></svg></span><figcaption><b>Aba</b>32 px</figcaption></figure></div></section><section id="arquivos" class="acento arquivos"><h2>Qual arquivo usar</h2><table><thead><tr><th>Para usar em</th><th>Formato</th><th>Arquivo</th></tr></thead><tbody><tr><td>Site e aplicativo</td><td>SVG</td><td><a href="arquivos/logo-claro.svg" download>logo-claro.svg</a></td></tr><tr><td>Fundo escuro</td><td>SVG</td><td><a href="arquivos/logo-escuro.svg" download>logo-escuro.svg</a></td></tr><tr><td>Avatar e favicon</td><td>SVG</td><td><a href="arquivos/icone.svg" download>icone.svg</a></td></tr><tr><td>Cores para sistemas</td><td>JSON</td><td><a href="arquivos/cores.json" download>cores.json</a></td></tr></tbody></table></section></main><div id="aviso" role="status" aria-live="polite"></div><dialog id="visor-peca" class="visor-peca" aria-labelledby="visor-titulo"><div class="visor-topo"><div class="visor-meta"><b id="visor-titulo"></b><span id="visor-sub"></span></div><button type="button" class="visor-fechar" data-fechar-visor>Fechar</button></div><div class="visor-palco" id="visor-palco"></div></dialog><script>document.querySelectorAll('[data-hex]').forEach((b)=>{b.addEventListener('click',async()=>{const h=b.dataset.hex;try{await navigator.clipboard.writeText(h);}catch{const t=document.createElement('textarea');t.value=h;document.body.append(t);t.select();document.execCommand('copy');t.remove();}const a=document.getElementById('aviso');a.textContent=h+' copiado';a.classList.add('on');clearTimeout(window.__bfgTimer);window.__bfgTimer=setTimeout(()=>a.classList.remove('on'),1600);});});const visor=document.getElementById('visor-peca');if(visor){const palco=document.getElementById('visor-palco');const tit=document.getElementById('visor-titulo');const sub=document.getElementById('visor-sub');let ultimoGatilho=null;document.querySelectorAll('.peca-gatilho').forEach((btn)=>{btn.addEventListener('click',()=>{const peca=btn.querySelector('.peca');if(!peca)return;ultimoGatilho=btn;const clone=peca.cloneNode(true);const fig=btn.closest('.peca-fig');if(fig&&fig.classList.contains('alta'))clone.dataset.orient='alta';palco.replaceChildren(clone);tit.textContent=btn.dataset.pecaTitulo||'';sub.textContent=[btn.dataset.pecaCanal,btn.dataset.pecaDim].filter(Boolean).join(', ');if(typeof visor.showModal==='function'){visor.showModal();}else{visor.setAttribute('open','');}});});visor.querySelector('[data-fechar-visor]')?.addEventListener('click',()=>visor.close());visor.addEventListener('click',(e)=>{if(e.target===visor)visor.close();});visor.addEventListener('close',()=>{if(ultimoGatilho)ultimoGatilho.focus();});}</script></body></html>

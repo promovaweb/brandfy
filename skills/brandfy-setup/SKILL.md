@@ -30,7 +30,7 @@ description: Prepara a configuração .brandfy, a árvore de artefatos e as inst
 
 3. Abrir `.brandfy/config.yaml` e ajustar nome, país, idioma, destino e fase da
    marca com o usuário.
-4. Quando o briefing ainda estiver incompleto, usar `$brandfy-entrevista` para
+4. Quando o briefing ainda estiver incompleto, usar a skill `brandfy-entrevista` para
    conduzir a descoberta e preencher os arquivos sem inventar respostas.
 5. Preencher `.brandfy/brief.md` apenas com fatos confirmados. Manter lacunas
    explícitas, com pergunta e responsável.

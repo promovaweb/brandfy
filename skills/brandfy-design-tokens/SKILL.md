@@ -56,7 +56,7 @@ description: Gera paletas acessíveis e tokens para websites e sistemas. Use par
 8. Documentar combinações permitidas. Não inferir legibilidade somente pela
    aparência.
 
-Importe o CSS produzido por `$brandfy-tipografia-web` em `global.css` e abra
+Importe o CSS produzido pela skill `brandfy-tipografia-web` em `global.css` e abra
 uma página nos modos light e dark. Uma fonte ausente deve acionar o fallback
 documentado sem mudar a hierarquia ou esconder um texto.
 

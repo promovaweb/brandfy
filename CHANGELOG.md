@@ -5,6 +5,32 @@ e a documentação portátil compartilham a mesma versão em cada release.
 Toda versão publicada também precisa ter uma seção neste arquivo, uma GitHub
 Release com a tag correspondente e um pacote `@promovaweb/brandfy` no npm.
 
+## [Unreleased]
+
+## [1.5.0] - 2026-12-29
+
+### Guia da marca, peças e fontes
+
+- O guia da marca agora sai em página web e em PDF horizontal, com as cores, as fontes e o logo do projeto (`build-guide.mjs`, na skill `brandfy-guia-pdf`). As tabelas do `BRAND.md` são atualizadas junto, sem apagar o texto existente.
+- Novas peças por canal, até 27 PNGs em `brand/templates/pecas/`, com uma página para ver e baixar (`export-pieces.mjs`).
+- Opções de fontes do Google Fonts para comparar com o nome da marca antes da escolha (`propose-fonts.mjs` e `choose-fonts.mjs`, na skill `brandfy-tipografia-web`).
+- O nome do logo pode ser convertido em curvas e aparece igual em qualquer computador (`build-wordmark.mjs`, na skill `brandfy-logo`).
+- A auditoria compara guia, peças e modelos com as escolhas da marca: cor fora da paleta, fonte trocada, logo desatualizado, contraste baixo e texto de modelo esquecido. O relatório explica como resolver cada item e aceita `--json`.
+- Os modelos editáveis em SVG já chegam com as cores, as fontes e o nome da marca.
+- O guia compilado do `BRAND.md` em A4 (`build-brand-guide.mjs`) passa a ser gravado em `brand/brand-document.pdf`.
+
+### Corrigido
+
+- A exportação do logo usa o Chrome para desenhar o SVG. Antes, os PNGs podiam sair com outra letra ou sem as linhas do símbolo.
+- Os PNGs do logo do próprio Brandfy saíam com letra serifada e foram refeitos.
+
+### Compatibilidade com agentes
+
+- Liga cada skill de `skills/` em `.agents/skills/` e `.claude/skills/` por links relativos, para que o repositório tenha as skills no Claude Code, no Codex e no Antigravity (`agy`).
+- Troca as chamadas `$skill` das skills e do `AGENTS.md` por "use a skill `<nome>`", forma que vale nos três agentes.
+- O `CHROMATIC.md` gerado pelo setup aponta para a skill `brandfy-design-tokens` em `.agents/skills/` ou `.claude/skills/`, sem citar `.codex/skills`.
+- `brandfy install` e `brandfy update` instalam as skills para `claude-code`, `codex`, `antigravity-cli` e `opencode` (`DEFAULT_AGENTS` em `cli/src/cli.mjs`), em vez de só `codex`. O Claude Code passa a receber as skills em `.claude/skills/` do projeto consumidor.
+
 ## [1.4.4] - 2026-11-22
 
 - Atualiza a identidade visual do projeto e sua apresentação no README.

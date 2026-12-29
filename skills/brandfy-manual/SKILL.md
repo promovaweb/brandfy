@@ -13,7 +13,7 @@ description: Compila o guia editável da marca a partir dos arquivos aprovados. 
 - **Escopo e idempotência:** atualizar seções afetadas sem apagar exemplos,
   exceções ou histórico válido.
 - **Validação:** conferir cada afirmação nos arquivos finais, validar links e
-  usar `$brandfy-auditoria`.
+  usar a skill `brandfy-auditoria`.
 - **Resumo final:** informar seções alteradas, fontes usadas e pendências.
 
 ## Fluxo
@@ -26,9 +26,14 @@ description: Compila o guia editável da marca a partir dos arquivos aprovados. 
    motion e aplicações.
 4. Incluir acessibilidade, licenças, consentimentos, marca registrada,
    co-branding, arquivos oficiais, usos proibidos, versionamento e governança.
-5. Usar caminhos relativos para imagens e exemplos que também serão exibidos
-   no PDF.
-6. Encaminhar a compilação para `$brandfy-guia-pdf`.
+5. Manter os blocos gerados (`cores`, `fontes`, `logos` e `arquivos`) sincronizados
+   pela skill `brandfy-guia-pdf` entre os marcadores
+   `<!-- brandfy:guide:<bloco>:start -->` e `<!-- brandfy:guide:<bloco>:end -->`,
+   evitando repetir hex, pesos ou arquivos à mão fora das fontes únicas.
+6. Usar caminhos relativos para imagens e exemplos vinculados ao manual.
+7. Encaminhar a geração do guia web e do PDF 16:9 para a skill `brandfy-guia-pdf`
+   (caminho padrão) e mostrar a página web e o PDF à pessoa antes de dar o guia
+   por aprovado.
 
 Compare cada seção com o arquivo vinculado. Quando o manual citar uma variante
 light, abra o SVG e uma exportação PNG sobre o fundo indicado, pois um nome
