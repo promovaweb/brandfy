@@ -7,6 +7,13 @@ Release com a tag correspondente e um pacote `@promovaweb/brandfy` no npm.
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-31
+
+### Alterado
+
+- O README ganha a seção "Apoio", com as empresas que apoiam a Promovaweb:
+  StayCloud e Orkesio.
+
 ## [1.5.0] - 2026-12-29
 
 ### Guia da marca, peças e fontes
