@@ -7,6 +7,16 @@ Release com a tag correspondente e um pacote `@promovaweb/brandfy` no npm.
 
 ## [Unreleased]
 
+## [1.5.3] - 2027-01-01
+
+<!-- resumo -->
+- Colaboração simplificada por issue no Brandfy, com texto pronto para o seu agente de IA abrir erros, ideias ou melhorias.
+<!-- /resumo -->
+
+### Alterado
+
+- Adicionada a seção `## Colabore` no `README.md`, o guia para abrir issues com agente no `CONTRIBUTING.md` e os modelos de issue `erro.yml`, `ideia.yml` e `melhoria.yml`, removendo pedidos de pull request.
+
 ## [1.5.2] - 2027-01-01
 
 ### Corrigido
