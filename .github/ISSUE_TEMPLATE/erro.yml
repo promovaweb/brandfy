@@ -1,0 +1,40 @@
+name: Relatar um erro
+description: Algo não funcionou como você esperava.
+title: "[erro] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pelo relato. Você não precisa programar nem enviar código.
+        Não cole senhas, chaves de API, tokens, e-mails, telefones ou informações de clientes.
+        Se for uma falha de segurança, use o canal privado descrito em `SECURITY.md`.
+  - type: textarea
+    id: relato
+    attributes:
+      label: O que aconteceu?
+      description: Conte do seu jeito o que você tentou fazer e o que deu errado.
+      placeholder: Tentei usar o comando ou recurso X e apareceu...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava que acontecesse?
+      description: Se quiser, explique qual resultado fazia sentido para você.
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir o erro?
+      description: Conte o passo a passo ou cole a mensagem de erro sem senhas nem chaves.
+  - type: input
+    id: ambiente
+    attributes:
+      label: Versão e sistema
+      description: Se souber, informe a versão usada e o sistema (Windows, Mac ou Linux).
+      placeholder: "Exemplo: versão 0.1.0, Linux"
+  - type: textarea
+    id: sugestao
+    attributes:
+      label: Sugestão de correção (opcional)
+      description: Se você ou seu agente já souber onde ajustar, escreva aqui o arquivo e o trecho.

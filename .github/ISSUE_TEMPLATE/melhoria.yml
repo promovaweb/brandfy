@@ -1,0 +1,28 @@
+name: Propor uma melhoria
+description: Algo já funciona, mas pode ficar mais simples, claro ou rápido.
+title: "[melhoria] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela sugestão. Você não precisa programar nem enviar código.
+        Não cole senhas, chaves de API, tokens, e-mails, telefones ou informações de clientes.
+  - type: textarea
+    id: relato
+    attributes:
+      label: O que pode melhorar?
+      description: Conte o que já existe hoje e o que está confuso, lento ou difícil de usar.
+      placeholder: Hoje acontece X, e fica difícil porque...
+    validations:
+      required: true
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Como poderia ficar melhor?
+      description: Explique como você prefere que funcione ou o que ajudaria no seu uso.
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: Mais detalhes (opcional)
+      description: Se você ou seu agente já souber o arquivo ou trecho envolvido, indique aqui.

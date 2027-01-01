@@ -241,9 +241,21 @@ uma mensagem de erro.
 - **Novidades:** acompanhe o [CHANGELOG](CHANGELOG.md) e as
   [releases](https://github.com/promovaweb/brandfy/releases).
 
+<!-- colaboracao:inicio -->
+## Colabore
+
+Não recebemos pull requests neste repositório. Se você encontrou um erro, teve uma ideia ou quer propor uma melhoria, copie a frase abaixo e cole no seu agente de IA para abrir uma issue:
+
+```text
+Leia https://raw.githubusercontent.com/promovaweb/brandfy/main/CONTRIBUTING.md e abra para mim uma issue no repositório promovaweb/brandfy. O que eu quero contar: <escreva aqui o erro, a ideia ou a melhoria, do seu jeito>
+```
+
+Prefere escrever direto pelo navegador? [Abra uma issue no GitHub](https://github.com/promovaweb/brandfy/issues/new/choose).
+<!-- colaboracao:fim -->
+
 ## Contribuir
 
-Leia o [CONTRIBUTING.md](CONTRIBUTING.md) antes de abrir um pull request. Ele
+Leia o [CONTRIBUTING.md](CONTRIBUTING.md) para colaborar por issue. Ele
 traz o ambiente, a organização do código, os comandos de validação e o fluxo
 de release.
 

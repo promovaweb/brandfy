@@ -1,0 +1,28 @@
+name: Sugerir uma ideia
+description: Proponha algo novo que ainda não existe no projeto.
+title: "[ideia] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por compartilhar sua ideia. Você não precisa programar nem enviar código.
+        Não cole senhas, chaves de API, tokens, e-mails, telefones ou informações de clientes.
+  - type: textarea
+    id: relato
+    attributes:
+      label: Qual é a sua ideia?
+      description: Conte do seu jeito o que você gostaria de fazer e o que falta hoje no projeto.
+      placeholder: Gostaria de conseguir fazer...
+    validations:
+      required: true
+  - type: textarea
+    id: uso
+    attributes:
+      label: Como você imagina usar isso?
+      description: Dê um exemplo do dia a dia de como isso ajudaria você.
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: Mais detalhes (opcional)
+      description: Outras informações ou referências públicas que ajudem a entender a ideia.
