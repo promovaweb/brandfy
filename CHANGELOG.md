@@ -7,6 +7,16 @@ Release com a tag correspondente e um pacote `@promovaweb/brandfy` no npm.
 
 ## [Unreleased]
 
+## [1.5.2] - 2027-01-01
+
+### Corrigido
+
+- Os links do guia do usuário em PDF e EPUB apontam sempre para a edição atual. Antes, a documentação oferecia a 1.4.1 e o README dos ebooks, a 1.1.0.
+
+### Adicionado
+
+- A validação da documentação reprova links do ebook com número de versão fixo.
+
 ## [1.5.1] - 2026-12-31
 
 ### Alterado

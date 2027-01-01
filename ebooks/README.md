@@ -21,22 +21,17 @@ A versão do guia do Brandfy está em [`VERSION`](VERSION) e segue SemVer:
 - `MINOR` registra um capítulo novo ou uma ampliação material.
 - `MAJOR` registra uma reorganização incompatível do percurso.
 
-Baixe a edição `v1.1.0` nos dois formatos:
+Baixe a edição vigente nos dois formatos pelos aliases permanentes:
 
-- [PDF do guia do usuário](Brandfy-Guia-do-Usuario-v1.1.0.pdf).
-- [EPUB do guia do usuário](Brandfy-Guia-do-Usuario-v1.1.0.epub).
+- [PDF do guia do usuário](ebook-brandfy.pdf): `ebook-brandfy.pdf`.
+- [EPUB do guia do usuário](ebook-brandfy.epub): `ebook-brandfy.epub`.
 
-Os artefatos do produto seguem estes nomes:
+Os artefatos versionados do produto seguem estes nomes:
 
 ```text
 Brandfy-Guia-do-Usuario-v<versão>.pdf
 Brandfy-Guia-do-Usuario-v<versão>.epub
 ```
-
-Para links permanentes, use os aliases da edição mais recente:
-
-- [PDF vigente](ebook-brandfy.pdf): `ebook-brandfy.pdf`;
-- [EPUB vigente](ebook-brandfy.epub): `ebook-brandfy.epub`.
 
 [`build.json`](build.json) registra a versão, o digest das fontes e os hashes
 dos dois arquivos.
