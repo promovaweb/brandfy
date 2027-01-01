@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "1.5.2",
-  "edition": "v1.5.2",
-  "generated_at": "2027-01-01T13:24:00.431592Z",
-  "source_sha256": "54b27f052d0df5c13edb7da463e81deef3e520ef7b25fc4338b230999dd0a488",
+  "version": "1.5.3",
+  "edition": "v1.5.3",
+  "generated_at": "2027-01-01T15:47:45.941122Z",
+  "source_sha256": "7256fd3865e5d40e2612c198455bb126d06a1e36150cd3cab32d6a8a144d671f",
   "sources": [
     "brand/logo/icon.png",
     "brand/pdf/fonts/inter-latin.woff2",
@@ -39,12 +39,12 @@
   ],
   "artifacts": {
     "pdf": {
-      "file": "Brandfy-Guia-do-Usuario-v1.5.2.pdf",
-      "sha256": "01fec966d2ba4db826b85f9d333df31eec2c07efff27dc650321ba9e6d48e3dc"
+      "file": "Brandfy-Guia-do-Usuario-v1.5.3.pdf",
+      "sha256": "b2ab949cdf401a66b6d09c180f1521bcebc703c42c96eb5b73392b8b084b1dcf"
     },
     "epub": {
-      "file": "Brandfy-Guia-do-Usuario-v1.5.2.epub",
-      "sha256": "a4d74a1531b4e4be0ac19b3d2a750e27a7870d96765cbe8ea60622dfd0325f1b"
+      "file": "Brandfy-Guia-do-Usuario-v1.5.3.epub",
+      "sha256": "6c4c3751d64545baf213fa68191229880e9bedee37a7623b560216824b1edb22"
     }
   }
 }
